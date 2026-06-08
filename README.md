@@ -47,7 +47,7 @@ accountqa/
   agent.py           NaiveAccountAgent - the baseline you will beat.
   cli.py             Run the agent against one account + question.
 data/
-  accounts/*.json    Five mock accounts (validated against schema.py).
+  accounts/*.json    Six mock accounts (validated against schema.py).
   SCHEMA.md          Human-readable tour of the schema and the dataset.
 examples/
   questions.md       A grab-bag of example questions to get you oriented.

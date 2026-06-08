@@ -11,7 +11,7 @@ from accountqa.schema import Account
 
 def test_all_accounts_load() -> None:
     accounts = load_accounts()
-    assert set(accounts) == {"acme", "globex", "initech", "umbrella", "vandelay"}
+    assert set(accounts) == {"acme", "globex", "initech", "umbrella", "vandelay", "hooli"}
     assert all(isinstance(a, Account) for a in accounts.values())
 
 

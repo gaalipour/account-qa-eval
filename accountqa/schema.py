@@ -165,6 +165,7 @@ class Opportunity(_Model):
     type: OpportunityType
     stage: OpportunityStage
     amount: float = Field(ge=0, description="Annual contract value of the deal.")
+    currency: str = "USD"
     probability: float = Field(ge=0, le=1)
     created_at: date
     close_date: date | None = None

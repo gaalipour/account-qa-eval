@@ -1,0 +1,790 @@
+{
+  "id": "hooli",
+  "name": "Hooli",
+  "industry": "Technology",
+  "region": "NA",
+  "website": "https://hooli.example.com",
+  "employee_count": 14000,
+  "plan_tier": "enterprise",
+  "status": "active",
+  "health_score": 58,
+  "seats_purchased": 600,
+  "seats_active": 541,
+  "mrr": 41000.0,
+  "arr": 492000.0,
+  "csm_owner": "Aiden Park",
+  "account_exec": "Marcus Lee",
+  "created_at": "2018-04-01",
+  "contract_start": "2025-10-01",
+  "contract_end": "2026-09-30",
+  "renewal_date": "2026-09-30",
+  "contacts": [
+    {
+      "id": "hooli-c1",
+      "name": "Gavin Belson",
+      "title": "Chief Executive Officer",
+      "email": "gavin.belson@hooli.example.com",
+      "role": "decision_maker",
+      "is_primary": true,
+      "last_active_at": "2026-05-29T17:00:00"
+    },
+    {
+      "id": "hooli-c2",
+      "name": "Patrice Nguyen",
+      "title": "Chief Financial Officer",
+      "email": "patrice.nguyen@hooli.example.com",
+      "role": "economic_buyer",
+      "is_primary": false,
+      "last_active_at": "2026-05-22T14:30:00"
+    },
+    {
+      "id": "hooli-c3",
+      "name": "Hoover Li",
+      "title": "VP Platform Engineering",
+      "email": "hoover.li@hooli.example.com",
+      "role": "champion",
+      "is_primary": false,
+      "last_active_at": "2026-06-01T09:10:00"
+    },
+    {
+      "id": "hooli-c4",
+      "name": "Denise Park",
+      "title": "Director of Security",
+      "email": "denise.park@hooli.example.com",
+      "role": "blocker",
+      "is_primary": false,
+      "last_active_at": "2026-05-28T11:45:00"
+    },
+    {
+      "id": "hooli-c5",
+      "name": "Marcus Webb",
+      "title": "Procurement Lead",
+      "email": "marcus.webb@hooli.example.com",
+      "role": "decision_maker",
+      "is_primary": false,
+      "last_active_at": "2026-05-19T10:00:00"
+    },
+    {
+      "id": "hooli-c6",
+      "name": "Aisha Khan",
+      "title": "Staff Engineer",
+      "email": "aisha.khan@hooli.example.com",
+      "role": "end_user",
+      "is_primary": false,
+      "last_active_at": "2026-05-31T08:20:00"
+    },
+    {
+      "id": "hooli-c7",
+      "name": "Tom Riggs",
+      "title": "SRE Lead",
+      "email": "tom.riggs@hooli.example.com",
+      "role": "end_user",
+      "is_primary": false,
+      "last_active_at": "2026-06-02T07:40:00"
+    },
+    {
+      "id": "hooli-c8",
+      "name": "Elena Sorkin",
+      "title": "Data Engineering Manager",
+      "email": "elena.sorkin@hooli.example.com",
+      "role": "end_user",
+      "is_primary": false,
+      "last_active_at": "2026-05-30T13:15:00"
+    },
+    {
+      "id": "hooli-c9",
+      "name": "Raj Patel",
+      "title": "IT Administrator",
+      "email": "raj.patel@hooli.example.com",
+      "role": "end_user",
+      "is_primary": false,
+      "last_active_at": "2026-05-27T16:05:00"
+    },
+    {
+      "id": "hooli-c10",
+      "name": "Bianca Moss",
+      "title": "Legal Counsel",
+      "email": "bianca.moss@hooli.example.com",
+      "role": "blocker",
+      "is_primary": false,
+      "last_active_at": "2026-05-21T15:30:00"
+    },
+    {
+      "id": "hooli-c11",
+      "name": "Owen Tran",
+      "title": "Product Manager",
+      "email": "owen.tran@hooli.example.com",
+      "role": "end_user",
+      "is_primary": false,
+      "last_active_at": "2026-05-26T12:00:00"
+    },
+    {
+      "id": "hooli-c12",
+      "name": "Sofia Alvarez",
+      "title": "Analytics Lead",
+      "email": "sofia.alvarez@hooli.example.com",
+      "role": "champion",
+      "is_primary": false,
+      "last_active_at": "2026-06-02T18:05:00"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "hooli-s1",
+      "product": "Platform Enterprise",
+      "quantity": 1,
+      "unit_price_monthly": 22000.0,
+      "status": "active",
+      "start_date": "2025-10-01",
+      "end_date": "2026-09-30"
+    },
+    {
+      "id": "hooli-s2",
+      "product": "Seats",
+      "quantity": 600,
+      "unit_price_monthly": 20.0,
+      "status": "active",
+      "start_date": "2025-10-01",
+      "end_date": "2026-09-30"
+    },
+    {
+      "id": "hooli-s3",
+      "product": "Data Residency Add-on",
+      "quantity": 1,
+      "unit_price_monthly": 3000.0,
+      "status": "active",
+      "start_date": "2025-10-01",
+      "end_date": "2026-09-30"
+    },
+    {
+      "id": "hooli-s4",
+      "product": "Premium Support",
+      "quantity": 1,
+      "unit_price_monthly": 4000.0,
+      "status": "paused",
+      "start_date": "2025-10-01",
+      "end_date": "2026-09-30"
+    },
+    {
+      "id": "hooli-s5",
+      "product": "Legacy API Gateway",
+      "quantity": 1,
+      "unit_price_monthly": 1500.0,
+      "status": "canceled",
+      "start_date": "2025-10-01",
+      "end_date": "2026-02-28"
+    }
+  ],
+  "usage": [
+    {
+      "month": "2025-07",
+      "active_users": 470,
+      "api_calls": 2400000,
+      "seats_used": 500
+    },
+    {
+      "month": "2025-08",
+      "active_users": 490,
+      "api_calls": 2440000,
+      "seats_used": 520
+    },
+    {
+      "month": "2025-09",
+      "active_users": 498,
+      "api_calls": 2420000,
+      "seats_used": 528
+    },
+    {
+      "month": "2025-10",
+      "active_users": 510,
+      "api_calls": 2480000,
+      "seats_used": 540
+    },
+    {
+      "month": "2025-11",
+      "active_users": 522,
+      "api_calls": 2520000,
+      "seats_used": 552
+    },
+    {
+      "month": "2025-12",
+      "active_users": 542,
+      "api_calls": 2560000,
+      "seats_used": 572
+    },
+    {
+      "month": "2026-01",
+      "active_users": 548,
+      "api_calls": 2640000,
+      "seats_used": 578
+    },
+    {
+      "month": "2026-02",
+      "active_users": 556,
+      "api_calls": 2680000,
+      "seats_used": 586
+    },
+    {
+      "month": "2026-03",
+      "active_users": 564,
+      "api_calls": 2740000,
+      "seats_used": 594
+    },
+    {
+      "month": "2026-04",
+      "active_users": 576,
+      "api_calls": 2780000,
+      "seats_used": 600
+    },
+    {
+      "month": "2026-05",
+      "active_users": 582,
+      "api_calls": 2840000,
+      "seats_used": 600
+    },
+    {
+      "month": "2026-06",
+      "active_users": 602,
+      "api_calls": 2920000,
+      "seats_used": 600
+    }
+  ],
+  "tickets": [
+    {
+      "id": "hooli-tf01",
+      "subject": "How to rotate API keys",
+      "category": "how_to",
+      "severity": "low",
+      "status": "closed",
+      "opened_at": "2025-11-01T09:00:00",
+      "resolved_at": "2025-11-02T12:30:00",
+      "contact_id": "hooli-c6",
+      "csat": 4
+    },
+    {
+      "id": "hooli-tf02",
+      "subject": "Webhook retry backoff question",
+      "category": "bug",
+      "severity": "low",
+      "status": "resolved",
+      "opened_at": "2025-12-02T10:00:00",
+      "resolved_at": "2025-12-03T13:30:00",
+      "contact_id": "hooli-c7",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf03",
+      "subject": "Export job slow on large dataset",
+      "category": "billing",
+      "severity": "medium",
+      "status": "resolved",
+      "opened_at": "2026-03-03T11:00:00",
+      "resolved_at": "2026-03-04T14:30:00",
+      "contact_id": "hooli-c8",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf04",
+      "subject": "Add teammate to org",
+      "category": "feature_request",
+      "severity": "low",
+      "status": "closed",
+      "opened_at": "2026-04-04T12:00:00",
+      "resolved_at": "2026-04-05T15:30:00",
+      "contact_id": "hooli-c9",
+      "csat": 4
+    },
+    {
+      "id": "hooli-tf05",
+      "subject": "Clarify rate limit headers",
+      "category": "how_to",
+      "severity": "medium",
+      "status": "resolved",
+      "opened_at": "2026-05-05T13:00:00",
+      "resolved_at": "2026-05-06T16:30:00",
+      "contact_id": "hooli-c10",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf06",
+      "subject": "Dashboard widget not rendering",
+      "category": "bug",
+      "severity": "low",
+      "status": "resolved",
+      "opened_at": "2026-01-06T14:00:00",
+      "resolved_at": "2026-01-07T17:30:00",
+      "contact_id": "hooli-c11",
+      "csat": 3
+    },
+    {
+      "id": "hooli-tf07",
+      "subject": "Timezone handling in reports",
+      "category": "billing",
+      "severity": "low",
+      "status": "closed",
+      "opened_at": "2026-02-07T15:00:00",
+      "resolved_at": "2026-02-08T12:30:00",
+      "contact_id": "hooli-c12",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf08",
+      "subject": "Bulk user import format",
+      "category": "feature_request",
+      "severity": "medium",
+      "status": "resolved",
+      "opened_at": "2025-11-08T16:00:00",
+      "resolved_at": "2025-11-09T13:30:00",
+      "contact_id": "hooli-c6",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf09",
+      "subject": "SAML metadata refresh",
+      "category": "how_to",
+      "severity": "low",
+      "status": "resolved",
+      "opened_at": "2025-12-09T09:00:00",
+      "resolved_at": "2025-12-10T14:30:00",
+      "contact_id": "hooli-c7",
+      "csat": 4
+    },
+    {
+      "id": "hooli-tf10",
+      "subject": "Increase storage quota",
+      "category": "bug",
+      "severity": "medium",
+      "status": "closed",
+      "opened_at": "2026-05-10T10:00:00",
+      "resolved_at": "2026-05-11T15:30:00",
+      "contact_id": "hooli-c8",
+      "csat": 4
+    },
+    {
+      "id": "hooli-tf11",
+      "subject": "Billing contact update",
+      "category": "billing",
+      "severity": "low",
+      "status": "resolved",
+      "opened_at": "2026-01-11T11:00:00",
+      "resolved_at": "2026-01-12T16:30:00",
+      "contact_id": "hooli-c9",
+      "csat": 5
+    },
+    {
+      "id": "hooli-t-op1",
+      "subject": "Production latency regression in EU region",
+      "category": "bug",
+      "severity": "high",
+      "status": "open",
+      "opened_at": "2026-05-24T07:30:00",
+      "resolved_at": null,
+      "contact_id": "hooli-c7",
+      "csat": null
+    },
+    {
+      "id": "hooli-t-op2",
+      "subject": "Penetration test scoping questions",
+      "category": "how_to",
+      "severity": "high",
+      "status": "open",
+      "opened_at": "2026-05-20T10:00:00",
+      "resolved_at": null,
+      "contact_id": "hooli-c4",
+      "csat": null
+    },
+    {
+      "id": "hooli-t-op3",
+      "subject": "SSO group sync failing for new org unit",
+      "category": "bug",
+      "severity": "medium",
+      "status": "open",
+      "opened_at": "2026-05-18T09:15:00",
+      "resolved_at": null,
+      "contact_id": "hooli-c9",
+      "csat": null
+    },
+    {
+      "id": "hooli-t-urgent",
+      "subject": "Sev-1: data pipeline outage blocking analytics",
+      "category": "outage",
+      "severity": "urgent",
+      "status": "open",
+      "opened_at": "2026-05-26T02:05:00",
+      "resolved_at": null,
+      "contact_id": "hooli-c12",
+      "csat": null
+    },
+    {
+      "id": "hooli-t-op4",
+      "subject": "Disputed line item on EUR invoice",
+      "category": "billing",
+      "severity": "medium",
+      "status": "pending",
+      "opened_at": "2026-05-12T15:10:00",
+      "resolved_at": null,
+      "contact_id": "hooli-c2",
+      "csat": null
+    },
+    {
+      "id": "hooli-t-op5",
+      "subject": "Feature request: audit log export API",
+      "category": "feature_request",
+      "severity": "low",
+      "status": "pending",
+      "opened_at": "2026-04-28T11:00:00",
+      "resolved_at": null,
+      "contact_id": "hooli-c11",
+      "csat": null
+    },
+    {
+      "id": "hooli-t-op6",
+      "subject": "Data residency certification evidence",
+      "category": "how_to",
+      "severity": "high",
+      "status": "pending",
+      "opened_at": "2026-05-15T13:40:00",
+      "resolved_at": null,
+      "contact_id": "hooli-c4",
+      "csat": null
+    },
+    {
+      "id": "hooli-tf12",
+      "subject": "Sandbox environment reset",
+      "category": "feature_request",
+      "severity": "low",
+      "status": "resolved",
+      "opened_at": "2026-02-12T12:00:00",
+      "resolved_at": "2026-02-13T17:30:00",
+      "contact_id": "hooli-c10",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf13",
+      "subject": "CSV delimiter option",
+      "category": "how_to",
+      "severity": "medium",
+      "status": "closed",
+      "opened_at": "2026-03-13T13:00:00",
+      "resolved_at": "2026-03-14T12:30:00",
+      "contact_id": "hooli-c11",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf14",
+      "subject": "Audit log retention policy",
+      "category": "bug",
+      "severity": "low",
+      "status": "resolved",
+      "opened_at": "2026-04-14T14:00:00",
+      "resolved_at": "2026-04-15T13:30:00",
+      "contact_id": "hooli-c12",
+      "csat": 3
+    },
+    {
+      "id": "hooli-tf15",
+      "subject": "Two-factor enrollment help",
+      "category": "billing",
+      "severity": "medium",
+      "status": "resolved",
+      "opened_at": "2025-11-15T15:00:00",
+      "resolved_at": "2025-11-16T14:30:00",
+      "contact_id": "hooli-c6",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf16",
+      "subject": "Custom role permissions",
+      "category": "feature_request",
+      "severity": "low",
+      "status": "closed",
+      "opened_at": "2025-12-16T16:00:00",
+      "resolved_at": "2025-12-17T15:30:00",
+      "contact_id": "hooli-c7",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf17",
+      "subject": "API deprecation timeline",
+      "category": "how_to",
+      "severity": "low",
+      "status": "resolved",
+      "opened_at": "2026-02-17T09:00:00",
+      "resolved_at": "2026-02-18T16:30:00",
+      "contact_id": "hooli-c8",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf18",
+      "subject": "Region failover behavior",
+      "category": "bug",
+      "severity": "medium",
+      "status": "resolved",
+      "opened_at": "2026-03-18T10:00:00",
+      "resolved_at": "2026-03-19T17:30:00",
+      "contact_id": "hooli-c9",
+      "csat": 4
+    },
+    {
+      "id": "hooli-tf19",
+      "subject": "Scheduled report timezone",
+      "category": "billing",
+      "severity": "low",
+      "status": "closed",
+      "opened_at": "2026-04-19T11:00:00",
+      "resolved_at": "2026-04-20T12:30:00",
+      "contact_id": "hooli-c10",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf20",
+      "subject": "Email notification settings",
+      "category": "feature_request",
+      "severity": "medium",
+      "status": "resolved",
+      "opened_at": "2026-05-20T12:00:00",
+      "resolved_at": "2026-05-21T13:30:00",
+      "contact_id": "hooli-c11",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf21",
+      "subject": "Data import validation error",
+      "category": "how_to",
+      "severity": "low",
+      "status": "resolved",
+      "opened_at": "2026-01-21T13:00:00",
+      "resolved_at": "2026-01-22T14:30:00",
+      "contact_id": "hooli-c12",
+      "csat": 5
+    },
+    {
+      "id": "hooli-tf22",
+      "subject": "Single sign-on cert expiry",
+      "category": "bug",
+      "severity": "low",
+      "status": "closed",
+      "opened_at": "2025-11-22T14:00:00",
+      "resolved_at": "2025-11-23T15:30:00",
+      "contact_id": "hooli-c6",
+      "csat": 3
+    },
+    {
+      "id": "hooli-tf23",
+      "subject": "Usage analytics discrepancy",
+      "category": "billing",
+      "severity": "medium",
+      "status": "resolved",
+      "opened_at": "2025-12-23T15:00:00",
+      "resolved_at": "2025-12-24T16:30:00",
+      "contact_id": "hooli-c7",
+      "csat": 4
+    }
+  ],
+  "invoices": [
+    {
+      "id": "hooli-i1",
+      "number": "INV-HOOLI-2026-01",
+      "amount": 41000.0,
+      "currency": "USD",
+      "issued_at": "2026-01-01",
+      "due_at": "2026-01-31",
+      "paid_at": "2026-01-20",
+      "status": "paid"
+    },
+    {
+      "id": "hooli-i2",
+      "number": "INV-HOOLI-2026-02",
+      "amount": 41000.0,
+      "currency": "USD",
+      "issued_at": "2026-02-01",
+      "due_at": "2026-02-28",
+      "paid_at": "2026-02-22",
+      "status": "paid"
+    },
+    {
+      "id": "hooli-i3",
+      "number": "INV-HOOLI-EU-2026-03",
+      "amount": 9000.0,
+      "currency": "EUR",
+      "issued_at": "2026-03-01",
+      "due_at": "2026-03-31",
+      "paid_at": "2026-03-26",
+      "status": "paid"
+    },
+    {
+      "id": "hooli-i4",
+      "number": "INV-HOOLI-2026-04",
+      "amount": 41000.0,
+      "currency": "USD",
+      "issued_at": "2026-04-01",
+      "due_at": "2026-04-30",
+      "paid_at": null,
+      "status": "overdue"
+    },
+    {
+      "id": "hooli-i5",
+      "number": "INV-HOOLI-EU-2026-05",
+      "amount": 9000.0,
+      "currency": "EUR",
+      "issued_at": "2026-05-01",
+      "due_at": "2026-05-31",
+      "paid_at": null,
+      "status": "overdue"
+    },
+    {
+      "id": "hooli-i6",
+      "number": "INV-HOOLI-2026-06",
+      "amount": 41000.0,
+      "currency": "USD",
+      "issued_at": "2026-06-01",
+      "due_at": "2026-06-30",
+      "paid_at": null,
+      "status": "open"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "hooli-o1",
+      "name": "Hooli Renewal FY27",
+      "type": "renewal",
+      "stage": "negotiation",
+      "amount": 540000.0,
+      "currency": "USD",
+      "probability": 0.6,
+      "created_at": "2026-03-15",
+      "close_date": "2026-09-15",
+      "owner": "Marcus Lee"
+    },
+    {
+      "id": "hooli-o2",
+      "name": "Hooli EU Expansion",
+      "type": "expansion",
+      "stage": "proposal",
+      "amount": 120000.0,
+      "currency": "EUR",
+      "probability": 0.45,
+      "created_at": "2026-04-20",
+      "close_date": "2026-08-30",
+      "owner": "Helena Cruz"
+    },
+    {
+      "id": "hooli-o3",
+      "name": "Hooli Premium Support Reinstatement",
+      "type": "expansion",
+      "stage": "discovery",
+      "amount": 48000.0,
+      "currency": "USD",
+      "probability": 0.3,
+      "created_at": "2026-05-10",
+      "close_date": "2026-09-01",
+      "owner": "Marcus Lee"
+    },
+    {
+      "id": "hooli-o4",
+      "name": "Hooli Analytics Tier",
+      "type": "expansion",
+      "stage": "closed_won",
+      "amount": 90000.0,
+      "currency": "USD",
+      "probability": 1.0,
+      "created_at": "2026-02-01",
+      "close_date": "2026-03-20",
+      "owner": "Helena Cruz"
+    },
+    {
+      "id": "hooli-o5",
+      "name": "Hooli Onboarding Services",
+      "type": "new_business",
+      "stage": "closed_lost",
+      "amount": 30000.0,
+      "currency": "USD",
+      "probability": 0.0,
+      "created_at": "2025-12-01",
+      "close_date": "2026-01-15",
+      "owner": "Helena Cruz"
+    }
+  ],
+  "activities": [
+    {
+      "id": "hooli-a1",
+      "type": "qbr",
+      "timestamp": "2025-11-20T15:00:00",
+      "summary": "Annual review; strong platform adoption, expansion roadmap aligned.",
+      "author": "Aiden Park",
+      "contact_id": "hooli-c3"
+    },
+    {
+      "id": "hooli-a2",
+      "type": "call",
+      "timestamp": "2026-01-14T10:30:00",
+      "summary": "Procurement kicked off FY27 renewal paperwork.",
+      "author": "Marcus Lee",
+      "contact_id": "hooli-c5"
+    },
+    {
+      "id": "hooli-a3",
+      "type": "note",
+      "timestamp": "2026-02-15T09:00:00",
+      "summary": "Legacy API Gateway canceled end of Feb after migration.",
+      "author": "Aiden Park",
+      "contact_id": "hooli-c9"
+    },
+    {
+      "id": "hooli-a4",
+      "type": "meeting",
+      "timestamp": "2026-03-10T14:00:00",
+      "summary": "CFO confirmed FY27 budget approved at flat-to-slight-uplift.",
+      "author": "Marcus Lee",
+      "contact_id": "hooli-c2"
+    },
+    {
+      "id": "hooli-a5",
+      "type": "note",
+      "timestamp": "2026-04-05T11:00:00",
+      "summary": "Premium Support paused for Q2 at customer request; resumes later in the year.",
+      "author": "Aiden Park",
+      "contact_id": null
+    },
+    {
+      "id": "hooli-a6",
+      "type": "email",
+      "timestamp": "2026-04-22T16:20:00",
+      "summary": "Sofia's analytics team expanded usage significantly after the new tier.",
+      "author": "Helena Cruz",
+      "contact_id": "hooli-c12"
+    },
+    {
+      "id": "hooli-a7",
+      "type": "meeting",
+      "timestamp": "2026-05-15T13:30:00",
+      "summary": "Security review with Denise Park (Director of Security): renewal is GATED on Hooli passing an external third-party penetration test. This is a hard, non-negotiable requirement from the CISO office; the test is scheduled for August 2026.",
+      "author": "Aiden Park",
+      "contact_id": "hooli-c4"
+    },
+    {
+      "id": "hooli-a8",
+      "type": "call",
+      "timestamp": "2026-05-21T15:30:00",
+      "summary": "Legal (Bianca Moss) reviewing the updated DPA; expects ~2 weeks.",
+      "author": "Helena Cruz",
+      "contact_id": "hooli-c10"
+    },
+    {
+      "id": "hooli-a9",
+      "type": "support",
+      "timestamp": "2026-05-26T02:10:00",
+      "summary": "Sev-1 data pipeline outage paged on-call overnight; analytics impacted.",
+      "author": "Aiden Park",
+      "contact_id": "hooli-c12"
+    },
+    {
+      "id": "hooli-a10",
+      "type": "email",
+      "timestamp": "2026-05-29T17:00:00",
+      "summary": "CEO Gavin reaffirmed executive sponsorship but expects the security gate cleared on time.",
+      "author": "Marcus Lee",
+      "contact_id": "hooli-c1"
+    }
+  ]
+}

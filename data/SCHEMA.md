@@ -39,14 +39,15 @@ One JSON file = one account = the full unit of work the agent reasons about.
   `severity ∈ {low, medium, high, urgent}`.
 - **Invoice** — `id, number, amount, currency, issued_at, due_at, paid_at, status`.
   `status ∈ {draft, open, paid, overdue, void}`.
-- **Opportunity** — `id, name, type, stage, amount, probability, created_at,
-  close_date, owner`. `stage ∈ {discovery, proposal, negotiation, closed_won, closed_lost}`.
+- **Opportunity** — `id, name, type, stage, amount, currency, probability,
+  created_at, close_date, owner`. `stage ∈ {discovery, proposal, negotiation,
+  closed_won, closed_lost}`; `currency` defaults to USD.
 - **Activity** — `id, type, timestamp, summary, author, contact_id`.
   `type ∈ {call, email, meeting, qbr, note, support}`.
 
 ## The dataset
 
-Five accounts ship in `data/accounts/`. They span healthy -> distressed and mix
+Six accounts ship in `data/accounts/`. They span healthy -> distressed and mix
 clean lookups with cases that require real work:
 
 | id | shape | scale |
@@ -56,6 +57,7 @@ clean lookups with cases that require real work:
 | `initech` | Small starter | small |
 | `umbrella` | Distressed pro | medium |
 | `vandelay` | Large enterprise | large (8 contacts, 10 tickets, 12 activities) |
+| `hooli` | Large enterprise | extra-large (12 contacts, 30 tickets, mixed-currency invoices/opps) |
 
 ## Modeling notes (decisions left to you)
 
