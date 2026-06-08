@@ -1,0 +1,185 @@
+{
+  "id": "globex",
+  "name": "Globex Logistics",
+  "industry": "Freight & Logistics",
+  "region": "EMEA",
+  "website": "https://globex.example.com",
+  "employee_count": 540,
+  "plan_tier": "business",
+  "status": "active",
+  "health_score": 52,
+  "seats_purchased": 50,
+  "seats_active": 31,
+  "mrr": 3900.0,
+  "arr": 46800.0,
+  "csm_owner": "Dana Whitfield",
+  "account_exec": "Helena Cruz",
+  "created_at": "2023-09-01",
+  "contract_start": "2025-08-15",
+  "contract_end": "2026-08-15",
+  "renewal_date": "2026-08-15",
+  "contacts": [
+    {
+      "id": "globex-c1",
+      "name": "Owen Hart",
+      "title": "Director of Operations",
+      "email": "owen.hart@globex.example.com",
+      "role": "decision_maker",
+      "is_primary": true,
+      "last_active_at": "2026-05-12T11:20:00"
+    },
+    {
+      "id": "globex-c2",
+      "name": "Lin Zhao",
+      "title": "Procurement Lead",
+      "email": "lin.zhao@globex.example.com",
+      "role": "economic_buyer",
+      "is_primary": false,
+      "last_active_at": "2026-03-30T13:00:00"
+    },
+    {
+      "id": "globex-c3",
+      "name": "Rafael Mendes",
+      "title": "IT Manager",
+      "email": "rafael.mendes@globex.example.com",
+      "role": "blocker",
+      "is_primary": false,
+      "last_active_at": "2026-05-09T08:45:00"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "globex-s1",
+      "product": "Platform Business",
+      "quantity": 1,
+      "unit_price_monthly": 3000.0,
+      "status": "active",
+      "start_date": "2025-08-15",
+      "end_date": "2026-08-15"
+    },
+    {
+      "id": "globex-s2",
+      "product": "Seats",
+      "quantity": 50,
+      "unit_price_monthly": 18.0,
+      "status": "active",
+      "start_date": "2025-08-15",
+      "end_date": "2026-08-15"
+    },
+    {
+      "id": "globex-s3",
+      "product": "Premium Support",
+      "quantity": 1,
+      "unit_price_monthly": 1500.0,
+      "status": "canceled",
+      "start_date": "2025-08-15",
+      "end_date": "2026-03-31"
+    }
+  ],
+  "usage": [
+    {"month": "2025-12", "active_users": 44, "api_calls": 88000, "seats_used": 45},
+    {"month": "2026-01", "active_users": 41, "api_calls": 81000, "seats_used": 43},
+    {"month": "2026-02", "active_users": 39, "api_calls": 73000, "seats_used": 40},
+    {"month": "2026-03", "active_users": 36, "api_calls": 64000, "seats_used": 37},
+    {"month": "2026-04", "active_users": 33, "api_calls": 51000, "seats_used": 34},
+    {"month": "2026-05", "active_users": 31, "api_calls": 42000, "seats_used": 31}
+  ],
+  "tickets": [
+    {
+      "id": "globex-t1",
+      "subject": "Sync jobs failing intermittently",
+      "category": "bug",
+      "severity": "high",
+      "status": "open",
+      "opened_at": "2026-05-18T07:30:00",
+      "resolved_at": null,
+      "contact_id": "globex-c3",
+      "csat": null
+    },
+    {
+      "id": "globex-t2",
+      "subject": "Disputed charge on March invoice",
+      "category": "billing",
+      "severity": "medium",
+      "status": "pending",
+      "opened_at": "2026-04-20T15:10:00",
+      "resolved_at": null,
+      "contact_id": "globex-c2",
+      "csat": null
+    },
+    {
+      "id": "globex-t3",
+      "subject": "How to export shipment report",
+      "category": "how_to",
+      "severity": "low",
+      "status": "resolved",
+      "opened_at": "2026-02-10T09:00:00",
+      "resolved_at": "2026-02-10T16:20:00",
+      "contact_id": "globex-c1",
+      "csat": 4
+    }
+  ],
+  "invoices": [
+    {
+      "id": "globex-i1",
+      "number": "INV-GLOBEX-2026-03",
+      "amount": 5400.0,
+      "currency": "USD",
+      "issued_at": "2026-03-01",
+      "due_at": "2026-03-31",
+      "paid_at": "2026-03-22",
+      "status": "paid"
+    },
+    {
+      "id": "globex-i2",
+      "number": "INV-GLOBEX-2026-04",
+      "amount": 3900.0,
+      "currency": "USD",
+      "issued_at": "2026-04-01",
+      "due_at": "2026-04-30",
+      "paid_at": null,
+      "status": "overdue"
+    },
+    {
+      "id": "globex-i3",
+      "number": "INV-GLOBEX-2026-06",
+      "amount": 3900.0,
+      "currency": "USD",
+      "issued_at": "2026-06-01",
+      "due_at": "2026-06-30",
+      "paid_at": null,
+      "status": "open"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "globex-o1",
+      "name": "Globex Renewal (at risk)",
+      "type": "renewal",
+      "stage": "discovery",
+      "amount": 46800.0,
+      "probability": 0.3,
+      "created_at": "2026-05-01",
+      "close_date": "2026-08-10",
+      "owner": "Helena Cruz"
+    }
+  ],
+  "activities": [
+    {
+      "id": "globex-a1",
+      "type": "call",
+      "timestamp": "2026-05-12T11:20:00",
+      "summary": "Owen raised concerns about reliability and the canceled support tier. Evaluating a competitor.",
+      "author": "Dana Whitfield",
+      "contact_id": "globex-c1"
+    },
+    {
+      "id": "globex-a2",
+      "type": "note",
+      "timestamp": "2026-04-21T10:00:00",
+      "summary": "Usage trending down 5 months straight; seats under-utilized (31 of 50).",
+      "author": "Dana Whitfield",
+      "contact_id": null
+    }
+  ]
+}

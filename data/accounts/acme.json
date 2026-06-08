@@ -1,0 +1,193 @@
+{
+  "id": "acme",
+  "name": "Acme Robotics",
+  "industry": "Industrial Automation",
+  "region": "NA",
+  "website": "https://acmerobotics.example.com",
+  "employee_count": 1800,
+  "plan_tier": "enterprise",
+  "status": "active",
+  "health_score": 88,
+  "seats_purchased": 200,
+  "seats_active": 176,
+  "mrr": 14000.0,
+  "arr": 168000.0,
+  "csm_owner": "Dana Whitfield",
+  "account_exec": "Marcus Lee",
+  "created_at": "2022-03-15",
+  "contract_start": "2025-07-01",
+  "contract_end": "2026-06-30",
+  "renewal_date": "2026-06-30",
+  "contacts": [
+    {
+      "id": "acme-c1",
+      "name": "Priya Nair",
+      "title": "VP Engineering",
+      "email": "priya.nair@acmerobotics.example.com",
+      "role": "champion",
+      "is_primary": true,
+      "last_active_at": "2026-05-28T16:40:00"
+    },
+    {
+      "id": "acme-c2",
+      "name": "Tom Becker",
+      "title": "CFO",
+      "email": "tom.becker@acmerobotics.example.com",
+      "role": "economic_buyer",
+      "is_primary": false,
+      "last_active_at": "2026-04-11T14:05:00"
+    },
+    {
+      "id": "acme-c3",
+      "name": "Sofia Ramos",
+      "title": "Staff Engineer",
+      "email": "sofia.ramos@acmerobotics.example.com",
+      "role": "end_user",
+      "is_primary": false,
+      "last_active_at": "2026-05-30T09:12:00"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "acme-s1",
+      "product": "Platform Enterprise",
+      "quantity": 1,
+      "unit_price_monthly": 8000.0,
+      "status": "active",
+      "start_date": "2025-07-01",
+      "end_date": "2026-06-30"
+    },
+    {
+      "id": "acme-s2",
+      "product": "Seats",
+      "quantity": 200,
+      "unit_price_monthly": 20.0,
+      "status": "active",
+      "start_date": "2025-07-01",
+      "end_date": "2026-06-30"
+    },
+    {
+      "id": "acme-s3",
+      "product": "Advanced Analytics",
+      "quantity": 1,
+      "unit_price_monthly": 2000.0,
+      "status": "paused",
+      "start_date": "2025-07-01",
+      "end_date": "2026-06-30"
+    }
+  ],
+  "usage": [
+    {"month": "2025-12", "active_users": 150, "api_calls": 412000, "seats_used": 168},
+    {"month": "2026-01", "active_users": 158, "api_calls": 455000, "seats_used": 170},
+    {"month": "2026-02", "active_users": 161, "api_calls": 470000, "seats_used": 172},
+    {"month": "2026-03", "active_users": 169, "api_calls": 503000, "seats_used": 174},
+    {"month": "2026-04", "active_users": 172, "api_calls": 528000, "seats_used": 175},
+    {"month": "2026-05", "active_users": 176, "api_calls": 561000, "seats_used": 176}
+  ],
+  "tickets": [
+    {
+      "id": "acme-t1",
+      "subject": "SSO metadata refresh question",
+      "category": "how_to",
+      "severity": "low",
+      "status": "open",
+      "opened_at": "2026-05-29T10:15:00",
+      "resolved_at": null,
+      "contact_id": "acme-c3",
+      "csat": null
+    },
+    {
+      "id": "acme-t2",
+      "subject": "Webhook retries delayed",
+      "category": "bug",
+      "severity": "medium",
+      "status": "resolved",
+      "opened_at": "2026-04-02T08:00:00",
+      "resolved_at": "2026-04-03T17:30:00",
+      "contact_id": "acme-c1",
+      "csat": 5
+    }
+  ],
+  "invoices": [
+    {
+      "id": "acme-i1",
+      "number": "INV-ACME-2026-04",
+      "amount": 12000.0,
+      "currency": "USD",
+      "issued_at": "2026-04-01",
+      "due_at": "2026-04-30",
+      "paid_at": "2026-04-18",
+      "status": "paid"
+    },
+    {
+      "id": "acme-i2",
+      "number": "INV-ACME-2026-05",
+      "amount": 12000.0,
+      "currency": "USD",
+      "issued_at": "2026-05-01",
+      "due_at": "2026-05-31",
+      "paid_at": "2026-05-20",
+      "status": "paid"
+    },
+    {
+      "id": "acme-i3",
+      "number": "INV-ACME-2026-06",
+      "amount": 12000.0,
+      "currency": "USD",
+      "issued_at": "2026-06-01",
+      "due_at": "2026-06-30",
+      "paid_at": null,
+      "status": "open"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "acme-o1",
+      "name": "Acme FY27 Renewal",
+      "type": "renewal",
+      "stage": "negotiation",
+      "amount": 156000.0,
+      "probability": 0.7,
+      "created_at": "2026-03-20",
+      "close_date": "2026-06-25",
+      "owner": "Marcus Lee"
+    },
+    {
+      "id": "acme-o2",
+      "name": "Acme Analytics Add-on",
+      "type": "expansion",
+      "stage": "proposal",
+      "amount": 24000.0,
+      "probability": 0.4,
+      "created_at": "2026-05-05",
+      "close_date": "2026-07-31",
+      "owner": "Marcus Lee"
+    }
+  ],
+  "activities": [
+    {
+      "id": "acme-a1",
+      "type": "qbr",
+      "timestamp": "2026-04-15T15:00:00",
+      "summary": "Q2 business review. Expansion to analytics discussed; strong adoption.",
+      "author": "Dana Whitfield",
+      "contact_id": "acme-c1"
+    },
+    {
+      "id": "acme-a2",
+      "type": "email",
+      "timestamp": "2026-05-28T16:40:00",
+      "summary": "Priya confirmed renewal budget approved pending legal review.",
+      "author": "Marcus Lee",
+      "contact_id": "acme-c1"
+    },
+    {
+      "id": "acme-a3",
+      "type": "note",
+      "timestamp": "2026-04-20T10:00:00",
+      "summary": "Advanced Analytics add-on paused for Q2 at the customer's request; expected to resume in July.",
+      "author": "Dana Whitfield",
+      "contact_id": null
+    }
+  ]
+}

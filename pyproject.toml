@@ -1,0 +1,24 @@
+[project]
+name = "account-qa-eval"
+version = "0.1.0"
+description = "Baseline B2B account Q&A agent + scaffolding for an evaluation-driven build exercise."
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7,<3",
+    "openai>=1.40",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# PEP 420 implicit namespace packages; no __init__.py files.
+packages = ["accountqa"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,125 @@
+{
+  "id": "initech",
+  "name": "Initech Software",
+  "industry": "SaaS",
+  "region": "NA",
+  "website": "https://initech.example.com",
+  "employee_count": 70,
+  "plan_tier": "starter",
+  "status": "active",
+  "health_score": 74,
+  "seats_purchased": 10,
+  "seats_active": 9,
+  "mrr": 500.0,
+  "arr": 6000.0,
+  "csm_owner": "Unassigned",
+  "account_exec": "Helena Cruz",
+  "created_at": "2026-01-20",
+  "contract_start": "2026-02-01",
+  "contract_end": "2027-01-31",
+  "renewal_date": "2027-01-31",
+  "contacts": [
+    {
+      "id": "initech-c1",
+      "name": "Peter Gibbons",
+      "title": "Engineering Lead",
+      "email": "peter.gibbons@initech.example.com",
+      "role": "champion",
+      "is_primary": true,
+      "last_active_at": "2026-05-31T18:02:00"
+    },
+    {
+      "id": "initech-c2",
+      "name": "Joanna Pierce",
+      "title": "Product Manager",
+      "email": "joanna.pierce@initech.example.com",
+      "role": "end_user",
+      "is_primary": false,
+      "last_active_at": "2026-05-25T12:30:00"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "initech-s1",
+      "product": "Platform Starter",
+      "quantity": 1,
+      "unit_price_monthly": 300.0,
+      "status": "active",
+      "start_date": "2026-02-01",
+      "end_date": "2027-01-31"
+    },
+    {
+      "id": "initech-s2",
+      "product": "Seats",
+      "quantity": 10,
+      "unit_price_monthly": 20.0,
+      "status": "active",
+      "start_date": "2026-02-01",
+      "end_date": "2027-01-31"
+    }
+  ],
+  "usage": [
+    {"month": "2026-02", "active_users": 5, "api_calls": 9000, "seats_used": 6},
+    {"month": "2026-03", "active_users": 6, "api_calls": 12500, "seats_used": 7},
+    {"month": "2026-04", "active_users": 8, "api_calls": 17800, "seats_used": 8},
+    {"month": "2026-05", "active_users": 9, "api_calls": 24100, "seats_used": 9}
+  ],
+  "tickets": [
+    {
+      "id": "initech-t1",
+      "subject": "Onboarding: how to invite teammates",
+      "category": "how_to",
+      "severity": "low",
+      "status": "closed",
+      "opened_at": "2026-02-05T10:00:00",
+      "resolved_at": "2026-02-05T11:15:00",
+      "contact_id": "initech-c1",
+      "csat": 5
+    }
+  ],
+  "invoices": [
+    {
+      "id": "initech-i1",
+      "number": "INV-INITECH-2026-02",
+      "amount": 500.0,
+      "currency": "USD",
+      "issued_at": "2026-02-01",
+      "due_at": "2026-03-02",
+      "paid_at": "2026-02-14",
+      "status": "paid"
+    },
+    {
+      "id": "initech-i2",
+      "number": "INV-INITECH-2026-05",
+      "amount": 500.0,
+      "currency": "USD",
+      "issued_at": "2026-05-01",
+      "due_at": "2026-05-31",
+      "paid_at": "2026-05-09",
+      "status": "paid"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "initech-o1",
+      "name": "Initech Seat Expansion",
+      "type": "expansion",
+      "stage": "discovery",
+      "amount": 3600.0,
+      "probability": 0.5,
+      "created_at": "2026-05-20",
+      "close_date": "2026-07-15",
+      "owner": "Helena Cruz"
+    }
+  ],
+  "activities": [
+    {
+      "id": "initech-a1",
+      "type": "email",
+      "timestamp": "2026-05-31T18:02:00",
+      "summary": "Peter asked about adding 5 more seats next quarter; growing fast.",
+      "author": "Helena Cruz",
+      "contact_id": "initech-c1"
+    }
+  ]
+}

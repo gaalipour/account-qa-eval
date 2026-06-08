@@ -1,0 +1,418 @@
+{
+  "id": "vandelay",
+  "name": "Vandelay Industries",
+  "industry": "Diversified Manufacturing",
+  "region": "EMEA",
+  "website": "https://vandelay.example.com",
+  "employee_count": 9400,
+  "plan_tier": "enterprise",
+  "status": "active",
+  "health_score": 67,
+  "seats_purchased": 400,
+  "seats_active": 362,
+  "mrr": 28000.0,
+  "arr": 336000.0,
+  "csm_owner": "Aiden Park",
+  "account_exec": "Helena Cruz",
+  "created_at": "2019-06-10",
+  "contract_start": "2025-10-01",
+  "contract_end": "2026-09-30",
+  "renewal_date": "2026-09-30",
+  "contacts": [
+    {
+      "id": "vandelay-c1",
+      "name": "Art Vandelay",
+      "title": "VP of Architecture",
+      "email": "art.vandelay@vandelay.example.com",
+      "role": "champion",
+      "is_primary": true,
+      "last_active_at": "2026-05-26T14:00:00"
+    },
+    {
+      "id": "vandelay-c2",
+      "name": "Helen Seinfeld",
+      "title": "Chief Financial Officer",
+      "email": "helen.seinfeld@vandelay.example.com",
+      "role": "economic_buyer",
+      "is_primary": false,
+      "last_active_at": "2026-05-02T10:30:00"
+    },
+    {
+      "id": "vandelay-c3",
+      "name": "George Costanza",
+      "title": "Director of Procurement",
+      "email": "george.costanza@vandelay.example.com",
+      "role": "decision_maker",
+      "is_primary": false,
+      "last_active_at": "2026-05-18T09:15:00"
+    },
+    {
+      "id": "vandelay-c4",
+      "name": "Elaine Benes",
+      "title": "Head of Data Governance",
+      "email": "elaine.benes@vandelay.example.com",
+      "role": "blocker",
+      "is_primary": false,
+      "last_active_at": "2026-05-24T16:20:00"
+    },
+    {
+      "id": "vandelay-c5",
+      "name": "Cosmo Kramer",
+      "title": "Platform Engineer",
+      "email": "cosmo.kramer@vandelay.example.com",
+      "role": "end_user",
+      "is_primary": false,
+      "last_active_at": "2026-05-29T08:05:00"
+    },
+    {
+      "id": "vandelay-c6",
+      "name": "Newman Post",
+      "title": "IT Operations Manager",
+      "email": "newman.post@vandelay.example.com",
+      "role": "end_user",
+      "is_primary": false,
+      "last_active_at": "2026-04-30T13:40:00"
+    },
+    {
+      "id": "vandelay-c7",
+      "name": "Jerry Hall",
+      "title": "Security Analyst",
+      "email": "jerry.hall@vandelay.example.com",
+      "role": "end_user",
+      "is_primary": false,
+      "last_active_at": "2026-05-15T11:11:00"
+    },
+    {
+      "id": "vandelay-c8",
+      "name": "Susan Ross",
+      "title": "Legal Counsel",
+      "email": "susan.ross@vandelay.example.com",
+      "role": "blocker",
+      "is_primary": false,
+      "last_active_at": "2026-05-21T15:50:00"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "vandelay-s1",
+      "product": "Platform Enterprise",
+      "quantity": 1,
+      "unit_price_monthly": 18000.0,
+      "status": "active",
+      "start_date": "2025-10-01",
+      "end_date": "2026-09-30"
+    },
+    {
+      "id": "vandelay-s2",
+      "product": "Seats",
+      "quantity": 400,
+      "unit_price_monthly": 20.0,
+      "status": "active",
+      "start_date": "2025-10-01",
+      "end_date": "2026-09-30"
+    },
+    {
+      "id": "vandelay-s3",
+      "product": "Sandbox Environments",
+      "quantity": 1,
+      "unit_price_monthly": 2000.0,
+      "status": "active",
+      "start_date": "2025-10-01",
+      "end_date": "2026-09-30"
+    },
+    {
+      "id": "vandelay-s4",
+      "product": "Legacy Connector",
+      "quantity": 1,
+      "unit_price_monthly": 900.0,
+      "status": "canceled",
+      "start_date": "2025-10-01",
+      "end_date": "2026-02-28"
+    }
+  ],
+  "usage": [
+    {"month": "2025-06", "active_users": 280, "api_calls": 980000, "seats_used": 300},
+    {"month": "2025-07", "active_users": 290, "api_calls": 1010000, "seats_used": 305},
+    {"month": "2025-08", "active_users": 298, "api_calls": 1040000, "seats_used": 312},
+    {"month": "2025-09", "active_users": 305, "api_calls": 1075000, "seats_used": 320},
+    {"month": "2025-10", "active_users": 312, "api_calls": 1100000, "seats_used": 330},
+    {"month": "2025-11", "active_users": 320, "api_calls": 1130000, "seats_used": 338},
+    {"month": "2025-12", "active_users": 318, "api_calls": 1120000, "seats_used": 340},
+    {"month": "2026-01", "active_users": 330, "api_calls": 1180000, "seats_used": 345},
+    {"month": "2026-02", "active_users": 341, "api_calls": 1225000, "seats_used": 350},
+    {"month": "2026-03", "active_users": 349, "api_calls": 1260000, "seats_used": 355},
+    {"month": "2026-04", "active_users": 356, "api_calls": 1300000, "seats_used": 359},
+    {"month": "2026-05", "active_users": 362, "api_calls": 1342000, "seats_used": 362}
+  ],
+  "tickets": [
+    {
+      "id": "vandelay-t1",
+      "subject": "Question about audit log retention",
+      "category": "how_to",
+      "severity": "low",
+      "status": "resolved",
+      "opened_at": "2026-01-12T10:00:00",
+      "resolved_at": "2026-01-12T15:00:00",
+      "contact_id": "vandelay-c7",
+      "csat": 5
+    },
+    {
+      "id": "vandelay-t2",
+      "subject": "SAML group mapping not syncing",
+      "category": "bug",
+      "severity": "medium",
+      "status": "resolved",
+      "opened_at": "2026-02-03T08:30:00",
+      "resolved_at": "2026-02-05T12:00:00",
+      "contact_id": "vandelay-c6",
+      "csat": 4
+    },
+    {
+      "id": "vandelay-t3",
+      "subject": "Feature request: bulk CSV import",
+      "category": "feature_request",
+      "severity": "low",
+      "status": "open",
+      "opened_at": "2026-03-01T09:45:00",
+      "resolved_at": null,
+      "contact_id": "vandelay-c5",
+      "csat": null
+    },
+    {
+      "id": "vandelay-t4",
+      "subject": "Report scheduler sending duplicate emails",
+      "category": "bug",
+      "severity": "medium",
+      "status": "resolved",
+      "opened_at": "2026-03-18T14:20:00",
+      "resolved_at": "2026-03-21T10:00:00",
+      "contact_id": "vandelay-c6",
+      "csat": 3
+    },
+    {
+      "id": "vandelay-t5",
+      "subject": "Data residency: confirm EU region storage",
+      "category": "how_to",
+      "severity": "urgent",
+      "status": "open",
+      "opened_at": "2026-05-14T07:00:00",
+      "resolved_at": null,
+      "contact_id": "vandelay-c4",
+      "csat": null
+    },
+    {
+      "id": "vandelay-t6",
+      "subject": "API rate limit clarification",
+      "category": "how_to",
+      "severity": "low",
+      "status": "closed",
+      "opened_at": "2026-04-01T11:00:00",
+      "resolved_at": "2026-04-01T13:30:00",
+      "contact_id": "vandelay-c5",
+      "csat": 5
+    },
+    {
+      "id": "vandelay-t7",
+      "subject": "Billing: consolidate invoices by entity",
+      "category": "billing",
+      "severity": "medium",
+      "status": "pending",
+      "opened_at": "2026-05-09T16:00:00",
+      "resolved_at": null,
+      "contact_id": "vandelay-c2",
+      "csat": null
+    },
+    {
+      "id": "vandelay-t8",
+      "subject": "SSO certificate rotation walkthrough",
+      "category": "how_to",
+      "severity": "low",
+      "status": "resolved",
+      "opened_at": "2026-05-11T10:10:00",
+      "resolved_at": "2026-05-11T17:00:00",
+      "contact_id": "vandelay-c7",
+      "csat": 4
+    },
+    {
+      "id": "vandelay-t9",
+      "subject": "Webhook signature validation failing",
+      "category": "bug",
+      "severity": "high",
+      "status": "open",
+      "opened_at": "2026-05-23T09:30:00",
+      "resolved_at": null,
+      "contact_id": "vandelay-c5",
+      "csat": null
+    },
+    {
+      "id": "vandelay-t10",
+      "subject": "Onboarding new business unit",
+      "category": "how_to",
+      "severity": "low",
+      "status": "closed",
+      "opened_at": "2026-02-20T08:00:00",
+      "resolved_at": "2026-02-22T09:00:00",
+      "contact_id": "vandelay-c1",
+      "csat": 5
+    }
+  ],
+  "invoices": [
+    {
+      "id": "vandelay-i1",
+      "number": "INV-VANDELAY-2026-02",
+      "amount": 28900.0,
+      "currency": "EUR",
+      "issued_at": "2026-02-01",
+      "due_at": "2026-03-03",
+      "paid_at": "2026-02-25",
+      "status": "paid"
+    },
+    {
+      "id": "vandelay-i2",
+      "number": "INV-VANDELAY-2026-03",
+      "amount": 28000.0,
+      "currency": "EUR",
+      "issued_at": "2026-03-01",
+      "due_at": "2026-03-31",
+      "paid_at": "2026-03-28",
+      "status": "paid"
+    },
+    {
+      "id": "vandelay-i3",
+      "number": "INV-VANDELAY-2026-04",
+      "amount": 28000.0,
+      "currency": "EUR",
+      "issued_at": "2026-04-01",
+      "due_at": "2026-04-30",
+      "paid_at": "2026-04-27",
+      "status": "paid"
+    },
+    {
+      "id": "vandelay-i4",
+      "number": "INV-VANDELAY-2026-06",
+      "amount": 28000.0,
+      "currency": "EUR",
+      "issued_at": "2026-06-01",
+      "due_at": "2026-06-30",
+      "paid_at": null,
+      "status": "open"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "vandelay-o1",
+      "name": "Vandelay Renewal FY27",
+      "type": "renewal",
+      "stage": "proposal",
+      "amount": 360000.0,
+      "probability": 0.65,
+      "created_at": "2026-04-01",
+      "close_date": "2026-09-15",
+      "owner": "Helena Cruz"
+    },
+    {
+      "id": "vandelay-o2",
+      "name": "Vandelay Premium Support Upgrade",
+      "type": "expansion",
+      "stage": "negotiation",
+      "amount": 36000.0,
+      "probability": 0.55,
+      "created_at": "2026-05-02",
+      "close_date": "2026-08-01",
+      "owner": "Helena Cruz"
+    },
+    {
+      "id": "vandelay-o3",
+      "name": "Vandelay APAC Expansion",
+      "type": "expansion",
+      "stage": "discovery",
+      "amount": 90000.0,
+      "probability": 0.25,
+      "created_at": "2026-05-20",
+      "close_date": "2026-11-30",
+      "owner": "Helena Cruz"
+    }
+  ],
+  "activities": [
+    {
+      "id": "vandelay-a1",
+      "type": "qbr",
+      "timestamp": "2025-11-12T13:00:00",
+      "summary": "Annual business review; expansion roadmap aligned, strong sponsor in Art Vandelay.",
+      "author": "Aiden Park",
+      "contact_id": "vandelay-c1"
+    },
+    {
+      "id": "vandelay-a2",
+      "type": "email",
+      "timestamp": "2026-01-15T09:00:00",
+      "summary": "Procurement requested updated MSA redlines for FY27.",
+      "author": "Helena Cruz",
+      "contact_id": "vandelay-c3"
+    },
+    {
+      "id": "vandelay-a3",
+      "type": "call",
+      "timestamp": "2026-02-10T11:30:00",
+      "summary": "Reviewed connector deprecation; legacy connector to be canceled end of Feb.",
+      "author": "Aiden Park",
+      "contact_id": "vandelay-c6"
+    },
+    {
+      "id": "vandelay-a4",
+      "type": "meeting",
+      "timestamp": "2026-03-05T15:00:00",
+      "summary": "Quarterly check-in; adoption healthy, sandbox usage growing.",
+      "author": "Aiden Park",
+      "contact_id": "vandelay-c1"
+    },
+    {
+      "id": "vandelay-a5",
+      "type": "note",
+      "timestamp": "2026-04-02T10:00:00",
+      "summary": "Helen (CFO) signaled budget is approved for renewal at flat-to-slight-uplift.",
+      "author": "Helena Cruz",
+      "contact_id": "vandelay-c2"
+    },
+    {
+      "id": "vandelay-a6",
+      "type": "meeting",
+      "timestamp": "2026-05-14T07:30:00",
+      "summary": "Elaine (Data Governance) stated renewal is CONTINGENT on EU data residency certification by Q3 2026; this is the single biggest blocker.",
+      "author": "Aiden Park",
+      "contact_id": "vandelay-c4"
+    },
+    {
+      "id": "vandelay-a7",
+      "type": "email",
+      "timestamp": "2026-05-18T09:15:00",
+      "summary": "George confirmed procurement will move once Legal signs off on data residency addendum.",
+      "author": "Helena Cruz",
+      "contact_id": "vandelay-c3"
+    },
+    {
+      "id": "vandelay-a8",
+      "type": "call",
+      "timestamp": "2026-05-21T15:50:00",
+      "summary": "Susan (Legal) reviewing the data residency addendum; expects ~2 weeks.",
+      "author": "Helena Cruz",
+      "contact_id": "vandelay-c8"
+    },
+    {
+      "id": "vandelay-a9",
+      "type": "support",
+      "timestamp": "2026-05-23T09:35:00",
+      "summary": "Webhook signature validation issue escalated by Cosmo; engineering investigating.",
+      "author": "Aiden Park",
+      "contact_id": "vandelay-c5"
+    },
+    {
+      "id": "vandelay-a10",
+      "type": "email",
+      "timestamp": "2026-05-26T14:00:00",
+      "summary": "Art reiterated executive support but emphasized the EU residency deadline is firm.",
+      "author": "Aiden Park",
+      "contact_id": "vandelay-c1"
+    }
+  ]
+}

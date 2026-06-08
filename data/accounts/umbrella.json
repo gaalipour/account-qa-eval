@@ -1,0 +1,207 @@
+{
+  "id": "umbrella",
+  "name": "Umbrella Health",
+  "industry": "Healthcare Technology",
+  "region": "NA",
+  "website": "https://umbrella.example.com",
+  "employee_count": 3200,
+  "plan_tier": "pro",
+  "status": "active",
+  "health_score": 31,
+  "seats_purchased": 120,
+  "seats_active": 58,
+  "mrr": 6400.0,
+  "arr": 76800.0,
+  "csm_owner": "Aiden Park",
+  "account_exec": "Marcus Lee",
+  "created_at": "2021-11-05",
+  "contract_start": "2025-07-15",
+  "contract_end": "2026-07-15",
+  "renewal_date": "2026-07-15",
+  "contacts": [
+    {
+      "id": "umbrella-c1",
+      "name": "Grace Okoye",
+      "title": "Director of Clinical Systems",
+      "email": "grace.okoye@umbrella.example.com",
+      "role": "champion",
+      "is_primary": true,
+      "last_active_at": "2026-05-22T09:30:00"
+    },
+    {
+      "id": "umbrella-c2",
+      "name": "Daniel Foster",
+      "title": "VP Information Security",
+      "email": "daniel.foster@umbrella.example.com",
+      "role": "blocker",
+      "is_primary": false,
+      "last_active_at": "2026-05-20T17:45:00"
+    },
+    {
+      "id": "umbrella-c3",
+      "name": "Maria Santos",
+      "title": "CIO",
+      "email": "maria.santos@umbrella.example.com",
+      "role": "economic_buyer",
+      "is_primary": false,
+      "last_active_at": "2026-02-28T10:00:00"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "umbrella-s1",
+      "product": "Platform Pro",
+      "quantity": 1,
+      "unit_price_monthly": 4000.0,
+      "status": "active",
+      "start_date": "2025-07-15",
+      "end_date": "2026-07-15"
+    },
+    {
+      "id": "umbrella-s2",
+      "product": "Seats",
+      "quantity": 120,
+      "unit_price_monthly": 20.0,
+      "status": "active",
+      "start_date": "2025-07-15",
+      "end_date": "2026-07-15"
+    }
+  ],
+  "usage": [
+    {"month": "2025-12", "active_users": 92, "api_calls": 240000, "seats_used": 95},
+    {"month": "2026-01", "active_users": 88, "api_calls": 228000, "seats_used": 90},
+    {"month": "2026-02", "active_users": 79, "api_calls": 201000, "seats_used": 82},
+    {"month": "2026-03", "active_users": 70, "api_calls": 176000, "seats_used": 74},
+    {"month": "2026-04", "active_users": 63, "api_calls": 150000, "seats_used": 66},
+    {"month": "2026-05", "active_users": 58, "api_calls": 131000, "seats_used": 58}
+  ],
+  "tickets": [
+    {
+      "id": "umbrella-t1",
+      "subject": "Production outage - dashboards unavailable",
+      "category": "outage",
+      "severity": "urgent",
+      "status": "open",
+      "opened_at": "2026-05-21T02:14:00",
+      "resolved_at": null,
+      "contact_id": "umbrella-c1",
+      "csat": null
+    },
+    {
+      "id": "umbrella-t2",
+      "subject": "SOC2 evidence request for audit",
+      "category": "how_to",
+      "severity": "high",
+      "status": "open",
+      "opened_at": "2026-05-19T13:00:00",
+      "resolved_at": null,
+      "contact_id": "umbrella-c2",
+      "csat": null
+    },
+    {
+      "id": "umbrella-t3",
+      "subject": "Data export job times out on large queries",
+      "category": "bug",
+      "severity": "high",
+      "status": "pending",
+      "opened_at": "2026-05-06T11:40:00",
+      "resolved_at": null,
+      "contact_id": "umbrella-c1",
+      "csat": null
+    },
+    {
+      "id": "umbrella-t4",
+      "subject": "Latency spikes during peak hours",
+      "category": "bug",
+      "severity": "medium",
+      "status": "resolved",
+      "opened_at": "2026-04-02T08:20:00",
+      "resolved_at": "2026-04-09T19:00:00",
+      "contact_id": "umbrella-c1",
+      "csat": 2
+    },
+    {
+      "id": "umbrella-t5",
+      "subject": "Billing: PO number update",
+      "category": "billing",
+      "severity": "low",
+      "status": "closed",
+      "opened_at": "2026-03-11T09:00:00",
+      "resolved_at": "2026-03-12T10:00:00",
+      "contact_id": "umbrella-c3",
+      "csat": 4
+    }
+  ],
+  "invoices": [
+    {
+      "id": "umbrella-i1",
+      "number": "INV-UMBRELLA-2026-04",
+      "amount": 6400.0,
+      "currency": "USD",
+      "issued_at": "2026-04-01",
+      "due_at": "2026-04-30",
+      "paid_at": "2026-04-29",
+      "status": "paid"
+    },
+    {
+      "id": "umbrella-i2",
+      "number": "INV-UMBRELLA-2026-05",
+      "amount": 6400.0,
+      "currency": "USD",
+      "issued_at": "2026-05-01",
+      "due_at": "2026-05-31",
+      "paid_at": null,
+      "status": "overdue"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "umbrella-o1",
+      "name": "Umbrella Renewal",
+      "type": "renewal",
+      "stage": "discovery",
+      "amount": 76800.0,
+      "probability": 0.2,
+      "created_at": "2026-04-25",
+      "close_date": "2026-07-10",
+      "owner": "Marcus Lee"
+    },
+    {
+      "id": "umbrella-o2",
+      "name": "Umbrella Security Add-on",
+      "type": "expansion",
+      "stage": "closed_lost",
+      "amount": 18000.0,
+      "probability": 0.0,
+      "created_at": "2026-02-01",
+      "close_date": "2026-03-15",
+      "owner": "Marcus Lee"
+    }
+  ],
+  "activities": [
+    {
+      "id": "umbrella-a1",
+      "type": "support",
+      "timestamp": "2026-05-21T02:14:00",
+      "summary": "Sev-1 outage paged on-call. Dashboards down ~3 hours overnight.",
+      "author": "Aiden Park",
+      "contact_id": "umbrella-c1"
+    },
+    {
+      "id": "umbrella-a2",
+      "type": "meeting",
+      "timestamp": "2026-05-20T17:45:00",
+      "summary": "Security review with Daniel; SOC2 evidence is a renewal blocker.",
+      "author": "Aiden Park",
+      "contact_id": "umbrella-c2"
+    },
+    {
+      "id": "umbrella-a3",
+      "type": "note",
+      "timestamp": "2026-05-01T09:00:00",
+      "summary": "Champion Grace is supportive but CIO Maria has gone quiet since February.",
+      "author": "Aiden Park",
+      "contact_id": null
+    }
+  ]
+}
