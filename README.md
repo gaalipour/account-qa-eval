@@ -64,9 +64,13 @@ Python 3.11+.
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
-pip install -e .            # installs deps and puts `accountqa` on the path
+pip install -e ".[dev]"     # runtime deps + `accountqa` on the path + pytest
+# (or just: make setup)
 # (or: pip install -r requirements.txt, then prefix commands with PYTHONPATH=.)
 ```
+
+There's a `Makefile` with shortcuts: `make setup`, `make test`, `make list`,
+`make demo`, and `make ask ACCOUNT=hooli Q="How many open tickets?"`.
 
 To use a real model, set an API key (offline stub runs need nothing). Any
 capable chat model is fine; the default (`gpt-4o-mini`) works well.
