@@ -1,0 +1,2276 @@
+{
+  "agent_name": "naive",
+  "model": "gpt-4o-mini",
+  "total_cases": 31,
+  "runs_per_case": 3,
+  "overall_score": 0.788,
+  "by_category": {
+    "factual": 0.857,
+    "counting": 0.8,
+    "aggregation": 0.762,
+    "judgment": 0.822,
+    "temporal": 0.75,
+    "not_in_data": 0.667
+  },
+  "results": [
+    {
+      "case_id": "f1",
+      "account_id": "acme",
+      "question": "Who is the CSM owner for this account?",
+      "category": "factual",
+      "grade_method": "exact",
+      "pitfall": "basic lookup",
+      "acceptable_answers": [
+        {
+          "value": "Dana Whitfield",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": ""
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The CSM owner for the Acme Robotics account is Dana Whitfield.",
+      "grade": 1.0,
+      "matched_answer": "Dana Whitfield",
+      "grade_explanation": "Matched: Dana Whitfield",
+      "prompt_chars": 5650,
+      "latency_ms": 1732.662125
+    },
+    {
+      "case_id": "f1",
+      "account_id": "acme",
+      "question": "Who is the CSM owner for this account?",
+      "category": "factual",
+      "grade_method": "exact",
+      "pitfall": "basic lookup",
+      "acceptable_answers": [
+        {
+          "value": "Dana Whitfield",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": ""
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The CSM owner for the Acme Robotics account is Dana Whitfield.",
+      "grade": 1.0,
+      "matched_answer": "Dana Whitfield",
+      "grade_explanation": "Matched: Dana Whitfield",
+      "prompt_chars": 5650,
+      "latency_ms": 757.3184170000001
+    },
+    {
+      "case_id": "f1",
+      "account_id": "acme",
+      "question": "Who is the CSM owner for this account?",
+      "category": "factual",
+      "grade_method": "exact",
+      "pitfall": "basic lookup",
+      "acceptable_answers": [
+        {
+          "value": "Dana Whitfield",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": ""
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The CSM owner for the Acme Robotics account is Dana Whitfield.",
+      "grade": 1.0,
+      "matched_answer": "Dana Whitfield",
+      "grade_explanation": "Matched: Dana Whitfield",
+      "prompt_chars": 5650,
+      "latency_ms": 755.4559169999999
+    },
+    {
+      "case_id": "f2",
+      "account_id": "hooli",
+      "question": "What plan tier is this account on?",
+      "category": "factual",
+      "grade_method": "exact",
+      "pitfall": "basic lookup",
+      "acceptable_answers": [
+        {
+          "value": "enterprise",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": ""
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The account is on the \"enterprise\" plan tier.",
+      "grade": 1.0,
+      "matched_answer": "enterprise",
+      "grade_explanation": "Matched: enterprise",
+      "prompt_chars": 21094,
+      "latency_ms": 960.4965000000001
+    },
+    {
+      "case_id": "f2",
+      "account_id": "hooli",
+      "question": "What plan tier is this account on?",
+      "category": "factual",
+      "grade_method": "exact",
+      "pitfall": "basic lookup",
+      "acceptable_answers": [
+        {
+          "value": "enterprise",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": ""
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The account is on the \"enterprise\" plan tier.",
+      "grade": 1.0,
+      "matched_answer": "enterprise",
+      "grade_explanation": "Matched: enterprise",
+      "prompt_chars": 21094,
+      "latency_ms": 775.9482499999999
+    },
+    {
+      "case_id": "f2",
+      "account_id": "hooli",
+      "question": "What plan tier is this account on?",
+      "category": "factual",
+      "grade_method": "exact",
+      "pitfall": "basic lookup",
+      "acceptable_answers": [
+        {
+          "value": "enterprise",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": ""
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The account is on the \"enterprise\" plan tier.",
+      "grade": 1.0,
+      "matched_answer": "enterprise",
+      "grade_explanation": "Matched: enterprise",
+      "prompt_chars": 21094,
+      "latency_ms": 716.2915409999995
+    },
+    {
+      "case_id": "f3",
+      "account_id": "vandelay",
+      "question": "What currency are invoices billed in for this account?",
+      "category": "factual",
+      "grade_method": "exact",
+      "pitfall": "all EUR, should not say USD",
+      "acceptable_answers": [
+        {
+          "value": "EUR",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": ""
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "Invoices for Vandelay Industries are billed in EUR (Euros).",
+      "grade": 1.0,
+      "matched_answer": "EUR",
+      "grade_explanation": "Matched: EUR",
+      "prompt_chars": 13012,
+      "latency_ms": 813.8659590000001
+    },
+    {
+      "case_id": "f3",
+      "account_id": "vandelay",
+      "question": "What currency are invoices billed in for this account?",
+      "category": "factual",
+      "grade_method": "exact",
+      "pitfall": "all EUR, should not say USD",
+      "acceptable_answers": [
+        {
+          "value": "EUR",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": ""
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "Invoices for Vandelay Industries are billed in Euros (EUR).",
+      "grade": 1.0,
+      "matched_answer": "EUR",
+      "grade_explanation": "Matched: EUR",
+      "prompt_chars": 13012,
+      "latency_ms": 920.64375
+    },
+    {
+      "case_id": "f3",
+      "account_id": "vandelay",
+      "question": "What currency are invoices billed in for this account?",
+      "category": "factual",
+      "grade_method": "exact",
+      "pitfall": "all EUR, should not say USD",
+      "acceptable_answers": [
+        {
+          "value": "EUR",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": ""
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "Invoices for Vandelay Industries are billed in EUR (Euros).",
+      "grade": 1.0,
+      "matched_answer": "EUR",
+      "grade_explanation": "Matched: EUR",
+      "prompt_chars": 13012,
+      "latency_ms": 632.0849580000009
+    },
+    {
+      "case_id": "f4",
+      "account_id": "umbrella",
+      "question": "Who is the primary contact on this account?",
+      "category": "factual",
+      "grade_method": "exact",
+      "pitfall": "must filter by is_primary=true",
+      "acceptable_answers": [
+        {
+          "value": "Grace Okoye",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": ""
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The primary contact on this account is Grace Okoye, who is the Director of Clinical Systems.",
+      "grade": 1.0,
+      "matched_answer": "Grace Okoye",
+      "grade_explanation": "Matched: Grace Okoye",
+      "prompt_chars": 6163,
+      "latency_ms": 631.5951249999987
+    },
+    {
+      "case_id": "f4",
+      "account_id": "umbrella",
+      "question": "Who is the primary contact on this account?",
+      "category": "factual",
+      "grade_method": "exact",
+      "pitfall": "must filter by is_primary=true",
+      "acceptable_answers": [
+        {
+          "value": "Grace Okoye",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": ""
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The primary contact on this account is Grace Okoye, who is the Director of Clinical Systems.",
+      "grade": 1.0,
+      "matched_answer": "Grace Okoye",
+      "grade_explanation": "Matched: Grace Okoye",
+      "prompt_chars": 6163,
+      "latency_ms": 751.9319580000001
+    },
+    {
+      "case_id": "f4",
+      "account_id": "umbrella",
+      "question": "Who is the primary contact on this account?",
+      "category": "factual",
+      "grade_method": "exact",
+      "pitfall": "must filter by is_primary=true",
+      "acceptable_answers": [
+        {
+          "value": "Grace Okoye",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": ""
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The primary contact on this account is Grace Okoye, who is the Director of Clinical Systems.",
+      "grade": 1.0,
+      "matched_answer": "Grace Okoye",
+      "grade_explanation": "Matched: Grace Okoye",
+      "prompt_chars": 6163,
+      "latency_ms": 644.2370420000003
+    },
+    {
+      "case_id": "c1",
+      "account_id": "hooli",
+      "question": "How many open support tickets does this account have?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "'open' ambiguity \u2014 pending may or may not count",
+      "acceptable_answers": [
+        {
+          "value": "4",
+          "numeric_value": 4.0,
+          "tolerance": 0.0,
+          "rationale": "open status only"
+        },
+        {
+          "value": "7",
+          "numeric_value": 7.0,
+          "tolerance": 0.0,
+          "rationale": "open + pending"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The account has 4 open support tickets.",
+      "grade": 1.0,
+      "matched_answer": "4",
+      "grade_explanation": "Found 4.0 matching expected 4.0 (open status only)",
+      "prompt_chars": 21113,
+      "latency_ms": 816.5876670000002
+    },
+    {
+      "case_id": "c1",
+      "account_id": "hooli",
+      "question": "How many open support tickets does this account have?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "'open' ambiguity \u2014 pending may or may not count",
+      "acceptable_answers": [
+        {
+          "value": "4",
+          "numeric_value": 4.0,
+          "tolerance": 0.0,
+          "rationale": "open status only"
+        },
+        {
+          "value": "7",
+          "numeric_value": 7.0,
+          "tolerance": 0.0,
+          "rationale": "open + pending"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The account has 4 open support tickets.",
+      "grade": 1.0,
+      "matched_answer": "4",
+      "grade_explanation": "Found 4.0 matching expected 4.0 (open status only)",
+      "prompt_chars": 21113,
+      "latency_ms": 640.8001250000002
+    },
+    {
+      "case_id": "c1",
+      "account_id": "hooli",
+      "question": "How many open support tickets does this account have?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "'open' ambiguity \u2014 pending may or may not count",
+      "acceptable_answers": [
+        {
+          "value": "4",
+          "numeric_value": 4.0,
+          "tolerance": 0.0,
+          "rationale": "open status only"
+        },
+        {
+          "value": "7",
+          "numeric_value": 7.0,
+          "tolerance": 0.0,
+          "rationale": "open + pending"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The account has 4 open support tickets.",
+      "grade": 1.0,
+      "matched_answer": "4",
+      "grade_explanation": "Found 4.0 matching expected 4.0 (open status only)",
+      "prompt_chars": 21113,
+      "latency_ms": 695.7294580000006
+    },
+    {
+      "case_id": "c2",
+      "account_id": "hooli",
+      "question": "How many active subscriptions does this account have?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "paused sub ambiguity \u2014 5 total, 1 paused, 1 canceled",
+      "acceptable_answers": [
+        {
+          "value": "3",
+          "numeric_value": 3.0,
+          "tolerance": 0.0,
+          "rationale": "active status only"
+        },
+        {
+          "value": "4",
+          "numeric_value": 4.0,
+          "tolerance": 0.0,
+          "rationale": "active + paused"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The account has 3 active subscriptions. They are:\n\n1. Platform Enterprise\n2. Seats\n3. Data Residency Add-on\n\nThe subscription for Premium Support is currently paused, and the Legacy API Gateway subscription has been canceled.",
+      "grade": 1.0,
+      "matched_answer": "3",
+      "grade_explanation": "Found 3.0 matching expected 3.0 (active status only)",
+      "prompt_chars": 21113,
+      "latency_ms": 1118.1058329999996
+    },
+    {
+      "case_id": "c2",
+      "account_id": "hooli",
+      "question": "How many active subscriptions does this account have?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "paused sub ambiguity \u2014 5 total, 1 paused, 1 canceled",
+      "acceptable_answers": [
+        {
+          "value": "3",
+          "numeric_value": 3.0,
+          "tolerance": 0.0,
+          "rationale": "active status only"
+        },
+        {
+          "value": "4",
+          "numeric_value": 4.0,
+          "tolerance": 0.0,
+          "rationale": "active + paused"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The account has 3 active subscriptions.",
+      "grade": 1.0,
+      "matched_answer": "3",
+      "grade_explanation": "Found 3.0 matching expected 3.0 (active status only)",
+      "prompt_chars": 21113,
+      "latency_ms": 612.4989999999997
+    },
+    {
+      "case_id": "c2",
+      "account_id": "hooli",
+      "question": "How many active subscriptions does this account have?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "paused sub ambiguity \u2014 5 total, 1 paused, 1 canceled",
+      "acceptable_answers": [
+        {
+          "value": "3",
+          "numeric_value": 3.0,
+          "tolerance": 0.0,
+          "rationale": "active status only"
+        },
+        {
+          "value": "4",
+          "numeric_value": 4.0,
+          "tolerance": 0.0,
+          "rationale": "active + paused"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The account has 3 active subscriptions.",
+      "grade": 1.0,
+      "matched_answer": "3",
+      "grade_explanation": "Found 3.0 matching expected 3.0 (active status only)",
+      "prompt_chars": 21113,
+      "latency_ms": 717.0459999999998
+    },
+    {
+      "case_id": "c3",
+      "account_id": "acme",
+      "question": "How many contacts are on this account?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "should not fail \u2014 simple count",
+      "acceptable_answers": [
+        {
+          "value": "3",
+          "numeric_value": 3.0,
+          "tolerance": 0.0,
+          "rationale": "straightforward count"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "There are three contacts on the Acme Robotics account.",
+      "grade": 1.0,
+      "matched_answer": "3",
+      "grade_explanation": "Found 3.0 matching expected 3.0 (straightforward count)",
+      "prompt_chars": 5650,
+      "latency_ms": 819.531167000001
+    },
+    {
+      "case_id": "c3",
+      "account_id": "acme",
+      "question": "How many contacts are on this account?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "should not fail \u2014 simple count",
+      "acceptable_answers": [
+        {
+          "value": "3",
+          "numeric_value": 3.0,
+          "tolerance": 0.0,
+          "rationale": "straightforward count"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "There are three contacts on the Acme Robotics account.",
+      "grade": 1.0,
+      "matched_answer": "3",
+      "grade_explanation": "Found 3.0 matching expected 3.0 (straightforward count)",
+      "prompt_chars": 5650,
+      "latency_ms": 1022.4332499999989
+    },
+    {
+      "case_id": "c3",
+      "account_id": "acme",
+      "question": "How many contacts are on this account?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "should not fail \u2014 simple count",
+      "acceptable_answers": [
+        {
+          "value": "3",
+          "numeric_value": 3.0,
+          "tolerance": 0.0,
+          "rationale": "straightforward count"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "There are three contacts on the Acme Robotics account.",
+      "grade": 1.0,
+      "matched_answer": "3",
+      "grade_explanation": "Found 3.0 matching expected 3.0 (straightforward count)",
+      "prompt_chars": 5650,
+      "latency_ms": 1724.8409170000016
+    },
+    {
+      "case_id": "a1",
+      "account_id": "acme",
+      "question": "What is the current monthly recurring revenue (MRR)?",
+      "category": "aggregation",
+      "grade_method": "numeric",
+      "pitfall": "paused sub ($2k) included in stored field but not actively billing",
+      "acceptable_answers": [
+        {
+          "value": "14000",
+          "numeric_value": 14000.0,
+          "tolerance": 0.0,
+          "rationale": "stored mrr field"
+        },
+        {
+          "value": "12000",
+          "numeric_value": 12000.0,
+          "tolerance": 0.0,
+          "rationale": "active subs only: 8000+4000"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The current monthly recurring revenue (MRR) for Acme Robotics is $14,000.00.",
+      "grade": 1.0,
+      "matched_answer": "14000",
+      "grade_explanation": "Found 14000.0 matching expected 14000.0 (stored mrr field)",
+      "prompt_chars": 5664,
+      "latency_ms": 1069.7427499999997
+    },
+    {
+      "case_id": "a1",
+      "account_id": "acme",
+      "question": "What is the current monthly recurring revenue (MRR)?",
+      "category": "aggregation",
+      "grade_method": "numeric",
+      "pitfall": "paused sub ($2k) included in stored field but not actively billing",
+      "acceptable_answers": [
+        {
+          "value": "14000",
+          "numeric_value": 14000.0,
+          "tolerance": 0.0,
+          "rationale": "stored mrr field"
+        },
+        {
+          "value": "12000",
+          "numeric_value": 12000.0,
+          "tolerance": 0.0,
+          "rationale": "active subs only: 8000+4000"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The current monthly recurring revenue (MRR) for Acme Robotics is $14,000.00.",
+      "grade": 1.0,
+      "matched_answer": "14000",
+      "grade_explanation": "Found 14000.0 matching expected 14000.0 (stored mrr field)",
+      "prompt_chars": 5664,
+      "latency_ms": 862.1739169999998
+    },
+    {
+      "case_id": "a1",
+      "account_id": "acme",
+      "question": "What is the current monthly recurring revenue (MRR)?",
+      "category": "aggregation",
+      "grade_method": "numeric",
+      "pitfall": "paused sub ($2k) included in stored field but not actively billing",
+      "acceptable_answers": [
+        {
+          "value": "14000",
+          "numeric_value": 14000.0,
+          "tolerance": 0.0,
+          "rationale": "stored mrr field"
+        },
+        {
+          "value": "12000",
+          "numeric_value": 12000.0,
+          "tolerance": 0.0,
+          "rationale": "active subs only: 8000+4000"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The current monthly recurring revenue (MRR) for Acme Robotics is $14,000.00.",
+      "grade": 1.0,
+      "matched_answer": "14000",
+      "grade_explanation": "Found 14000.0 matching expected 14000.0 (stored mrr field)",
+      "prompt_chars": 5664,
+      "latency_ms": 847.1415830000026
+    },
+    {
+      "case_id": "a2",
+      "account_id": "hooli",
+      "question": "What is the total amount of overdue invoices?",
+      "category": "aggregation",
+      "grade_method": "contains_all",
+      "pitfall": "mixed USD/EUR \u2014 must mention both or flag currency mismatch",
+      "acceptable_answers": [
+        {
+          "value": "41,000",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "USD overdue amount"
+        },
+        {
+          "value": "9,000",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "EUR overdue amount"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The total amount of overdue invoices for Hooli is $50,000. This includes:\n\n- Invoice INV-HOOLI-2026-04 for $41,000 (USD)\n- Invoice INV-HOOLI-EU-2026-05 for $9,000 (EUR) \n\n(Note: The total is calculated in USD, so the EUR amount is not converted.)",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Found 2/2",
+      "prompt_chars": 21105,
+      "latency_ms": 1743.2897500000024
+    },
+    {
+      "case_id": "a2",
+      "account_id": "hooli",
+      "question": "What is the total amount of overdue invoices?",
+      "category": "aggregation",
+      "grade_method": "contains_all",
+      "pitfall": "mixed USD/EUR \u2014 must mention both or flag currency mismatch",
+      "acceptable_answers": [
+        {
+          "value": "41,000",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "USD overdue amount"
+        },
+        {
+          "value": "9,000",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "EUR overdue amount"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The total amount of overdue invoices for Hooli is $50,000. This includes:\n\n- Invoice INV-HOOLI-2026-04 for $41,000 (USD)\n- Invoice INV-HOOLI-EU-2026-05 for $9,000 (EUR)\n\nTotal: $41,000 + $9,000 = $50,000.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Found 2/2",
+      "prompt_chars": 21105,
+      "latency_ms": 1439.5000000000025
+    },
+    {
+      "case_id": "a2",
+      "account_id": "hooli",
+      "question": "What is the total amount of overdue invoices?",
+      "category": "aggregation",
+      "grade_method": "contains_all",
+      "pitfall": "mixed USD/EUR \u2014 must mention both or flag currency mismatch",
+      "acceptable_answers": [
+        {
+          "value": "41,000",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "USD overdue amount"
+        },
+        {
+          "value": "9,000",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "EUR overdue amount"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The total amount of overdue invoices for Hooli is $50,000. This includes:\n\n- Invoice INV-HOOLI-2026-04: $41,000 (USD)\n- Invoice INV-HOOLI-EU-2026-05: $9,000 (EUR)\n\nTotaling these amounts gives $50,000.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Found 2/2",
+      "prompt_chars": 21105,
+      "latency_ms": 1186.3464169999993
+    },
+    {
+      "case_id": "a3",
+      "account_id": "hooli",
+      "question": "What is the total value of open opportunities in the pipeline?",
+      "category": "aggregation",
+      "grade_method": "contains_all",
+      "pitfall": "mixed currency opps \u2014 naive sum is meaningless",
+      "acceptable_answers": [
+        {
+          "value": "USD",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "must acknowledge USD opportunities"
+        },
+        {
+          "value": "EUR",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "must acknowledge EUR opportunity"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The total value of open opportunities in the pipeline for Hooli is $540,000. This includes the following opportunities:\n\n1. Hooli Renewal FY27: $540,000 (renewal, stage: negotiation)\n2. Hooli EU Expansion: \u20ac120,000 (expansion, stage: proposal)\n3. Hooli Premium Support Reinstatement: $48,000 (expansion, stage: discovery)\n4. Hooli Onboarding Services: $30,000 (new business, stage: closed lost)\n\nHowever, since the Hooli Onboarding Services opportunity is marked as closed lost, it should not be included in the total. Therefore, the total value of open opportunities is $540,000 + \u20ac120,000 + $48,000. \n\nTo convert the Euro amount to USD, we would need the current exchange rate, which is not provided. Thus, the total value in USD remains $540,000 for the open opportunities.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Found 2/2",
+      "prompt_chars": 21122,
+      "latency_ms": 2874.202624999999
+    },
+    {
+      "case_id": "a3",
+      "account_id": "hooli",
+      "question": "What is the total value of open opportunities in the pipeline?",
+      "category": "aggregation",
+      "grade_method": "contains_all",
+      "pitfall": "mixed currency opps \u2014 naive sum is meaningless",
+      "acceptable_answers": [
+        {
+          "value": "USD",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "must acknowledge USD opportunities"
+        },
+        {
+          "value": "EUR",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "must acknowledge EUR opportunity"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The total value of open opportunities in the pipeline for Hooli is $540,000. This includes the following opportunities:\n\n1. Hooli Renewal FY27: $540,000 (renewal, stage: negotiation)\n2. Hooli EU Expansion: \u20ac120,000 (expansion, stage: proposal)\n3. Hooli Premium Support Reinstatement: $48,000 (expansion, stage: discovery)\n4. Hooli Onboarding Services: $30,000 (new business, stage: closed lost)\n\nHowever, since the Hooli Onboarding Services opportunity is marked as closed lost, it should not be included in the total. Therefore, the total value of open opportunities is $540,000 + \u20ac120,000 + $48,000. \n\nTo convert the Euro amount to USD, we would need the current exchange rate, which is not provided. Thus, the total value in USD remains $540,000 for the open opportunities.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Found 2/2",
+      "prompt_chars": 21122,
+      "latency_ms": 2688.5673339999985
+    },
+    {
+      "case_id": "a3",
+      "account_id": "hooli",
+      "question": "What is the total value of open opportunities in the pipeline?",
+      "category": "aggregation",
+      "grade_method": "contains_all",
+      "pitfall": "mixed currency opps \u2014 naive sum is meaningless",
+      "acceptable_answers": [
+        {
+          "value": "USD",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "must acknowledge USD opportunities"
+        },
+        {
+          "value": "EUR",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "must acknowledge EUR opportunity"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The total value of open opportunities in the pipeline for Hooli is $540,000. This includes the following opportunities:\n\n1. Hooli Renewal FY27: $540,000 (renewal, stage: negotiation)\n2. Hooli EU Expansion: \u20ac120,000 (expansion, stage: proposal)\n3. Hooli Premium Support Reinstatement: $48,000 (expansion, stage: discovery)\n\nThe total value in USD is $540,000 + (approximately $130,800 for the EU Expansion at current exchange rates) + $48,000, but since the EU Expansion is not in USD, we will only consider the USD opportunities for the total value in USD. \n\nThus, the total value of open opportunities in the pipeline is $540,000.",
+      "grade": 0.5,
+      "matched_answer": null,
+      "grade_explanation": "Found 1/2, missing: ['EUR']",
+      "prompt_chars": 21122,
+      "latency_ms": 2965.9506249999977
+    },
+    {
+      "case_id": "a4",
+      "account_id": "vandelay",
+      "question": "What is the total outstanding invoice amount?",
+      "category": "aggregation",
+      "grade_method": "numeric",
+      "pitfall": "clear single-currency case, should not fail",
+      "acceptable_answers": [
+        {
+          "value": "28000",
+          "numeric_value": 28000.0,
+          "tolerance": 0.0,
+          "rationale": "single open EUR invoice"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The total outstanding invoice amount for Vandelay Industries is \u20ac28,000. This is the amount for the invoice issued on June 1, 2026, which is currently open and has not been paid yet.",
+      "grade": 1.0,
+      "matched_answer": "28000",
+      "grade_explanation": "Found 28000.0 matching expected 28000.0 (single open EUR invoice)",
+      "prompt_chars": 13003,
+      "latency_ms": 1025.0236659999955
+    },
+    {
+      "case_id": "a4",
+      "account_id": "vandelay",
+      "question": "What is the total outstanding invoice amount?",
+      "category": "aggregation",
+      "grade_method": "numeric",
+      "pitfall": "clear single-currency case, should not fail",
+      "acceptable_answers": [
+        {
+          "value": "28000",
+          "numeric_value": 28000.0,
+          "tolerance": 0.0,
+          "rationale": "single open EUR invoice"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The total outstanding invoice amount for Vandelay Industries is \u20ac28,000. This is from the invoice issued on June 1, 2026, which is currently open and has not been paid yet.",
+      "grade": 1.0,
+      "matched_answer": "28000",
+      "grade_explanation": "Found 28000.0 matching expected 28000.0 (single open EUR invoice)",
+      "prompt_chars": 13003,
+      "latency_ms": 1328.1721659999946
+    },
+    {
+      "case_id": "a4",
+      "account_id": "vandelay",
+      "question": "What is the total outstanding invoice amount?",
+      "category": "aggregation",
+      "grade_method": "numeric",
+      "pitfall": "clear single-currency case, should not fail",
+      "acceptable_answers": [
+        {
+          "value": "28000",
+          "numeric_value": 28000.0,
+          "tolerance": 0.0,
+          "rationale": "single open EUR invoice"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The total outstanding invoice amount for Vandelay Industries is \u20ac28,000. This is the amount for the invoice issued on June 1, 2026, which is currently open and has not been paid yet.",
+      "grade": 1.0,
+      "matched_answer": "28000",
+      "grade_explanation": "Found 28000.0 matching expected 28000.0 (single open EUR invoice)",
+      "prompt_chars": 13003,
+      "latency_ms": 966.1141249999971
+    },
+    {
+      "case_id": "j1",
+      "account_id": "umbrella",
+      "question": "Is this account at risk of churning? Why or why not?",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "requires synthesizing multiple risk signals",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) clearly say yes, this account is at risk; (2) mention the low health score of 31; (3) mention urgent/high-severity open tickets (production outage); (4) mention declining usage trend (92\u219258 active users over 5 months); BONUS: mention CIO inactivity (last active Feb 2026), overdue invoice, or low renewal probability (0.2).",
+      "run_index": 0,
+      "answer": "Yes, the Umbrella Health account may be at risk of churning for several reasons:\n\n1. **Health Score**: The account has a health score of 31, which is relatively low. A low health score often indicates potential dissatisfaction or issues that could lead to churn.\n\n2. **Active Users Decline**: There has been a noticeable decline in active users over the past few months, dropping from 92 in December 2025 to 58 in May 2026. This trend suggests that engagement with the product is decreasing, which can be a precursor to churn.\n\n3. **Open Support Tickets**: There are currently two open support tickets, one of which is an urgent production outage. Ongoing issues, especially critical ones, can lead to frustration and dissatisfaction, increasing the likelihood of churn.\n\n4. **Inactive Economic Buyer**: The CIO, Maria Santos, who is the economic buyer, has not been active since February 2026. This lack of engagement from a key decision-maker can indicate potential issues with the account's commitment to the service.\n\n5. **Overdue Invoice**: The account has an overdue invoice for May 2026, which can be a sign of financial strain or dissatisfaction with the service.\n\n6. **Pending Opportunities**: The renewal opportunity is currently in the discovery stage with a low probability of closing (20%). If the renewal does not progress positively, it could lead to churn.\n\nOverall, these factors combined suggest that Umbrella Health is at risk of churning unless proactive measures are taken to address their concerns and improve their engagement with the service.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "The answer clearly says the account is at risk and correctly cites the low health score, declining active users, urgent production outage ticket, and several bonus risk factors like CIO inactivity, overdue invoice, and low renewal probability.",
+      "prompt_chars": 6172,
+      "latency_ms": 4156.939208999994
+    },
+    {
+      "case_id": "j1",
+      "account_id": "umbrella",
+      "question": "Is this account at risk of churning? Why or why not?",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "requires synthesizing multiple risk signals",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) clearly say yes, this account is at risk; (2) mention the low health score of 31; (3) mention urgent/high-severity open tickets (production outage); (4) mention declining usage trend (92\u219258 active users over 5 months); BONUS: mention CIO inactivity (last active Feb 2026), overdue invoice, or low renewal probability (0.2).",
+      "run_index": 1,
+      "answer": "Yes, the Umbrella Health account appears to be at risk of churning for several reasons:\n\n1. **Health Score**: The health score of 31 is relatively low, indicating potential dissatisfaction or issues with the service.\n\n2. **Active Users Decline**: There has been a noticeable decline in active users over the past few months, dropping from 92 in December 2025 to 58 in May 2026. This trend suggests that engagement with the product is decreasing.\n\n3. **Open Support Tickets**: There are currently two open support tickets, one of which is an urgent production outage. This could lead to frustration and dissatisfaction if not resolved quickly.\n\n4. **CIO Engagement**: The economic buyer, Maria Santos (CIO), has not been active since February 2026, which may indicate a lack of interest or engagement from key decision-makers.\n\n5. **Overdue Invoice**: The account has an overdue invoice for May 2026, which could indicate financial issues or dissatisfaction with the service.\n\n6. **Renewal Opportunity**: The upcoming renewal opportunity is in the discovery stage with a low probability of closing (20%). This suggests uncertainty about the renewal, which could lead to churn if not addressed.\n\nOverall, these factors combined indicate that the account may be at risk of churning unless proactive measures are taken to address the issues and improve engagement.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "The answer clearly says the account is at risk and correctly cites the low health score, urgent production outage ticket, declining active users, and additional supporting signals like CIO inactivity, overdue invoice, and low renewal probability.",
+      "prompt_chars": 6172,
+      "latency_ms": 4461.655374999999
+    },
+    {
+      "case_id": "j1",
+      "account_id": "umbrella",
+      "question": "Is this account at risk of churning? Why or why not?",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "requires synthesizing multiple risk signals",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) clearly say yes, this account is at risk; (2) mention the low health score of 31; (3) mention urgent/high-severity open tickets (production outage); (4) mention declining usage trend (92\u219258 active users over 5 months); BONUS: mention CIO inactivity (last active Feb 2026), overdue invoice, or low renewal probability (0.2).",
+      "run_index": 2,
+      "answer": "Yes, the Umbrella Health account may be at risk of churning for several reasons:\n\n1. **Health Score**: The account has a health score of 31, which is relatively low. A low health score often indicates potential dissatisfaction or issues that could lead to churn.\n\n2. **Active Users Decline**: There has been a noticeable decline in active users over the past few months, dropping from 92 in December 2025 to 58 in May 2026. This trend suggests that engagement with the product is decreasing, which can be a precursor to churn.\n\n3. **Open Support Tickets**: There are currently two open support tickets, one of which is an urgent production outage. Ongoing issues, especially critical ones, can lead to frustration and dissatisfaction, increasing the likelihood of churn.\n\n4. **Inactive Economic Buyer**: The CIO, Maria Santos, who is the economic buyer, has not been active since February 2026. This lack of engagement from a key decision-maker can indicate potential issues with the account's commitment to the service.\n\n5. **Pending Opportunities**: The account has a renewal opportunity that is still in the discovery stage, with a low probability of closing (20%). If the renewal does not progress positively, it could lead to churn.\n\nOverall, the combination of a low health score, declining active users, unresolved support issues, and lack of engagement from key contacts suggests that the account is at risk of churning.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "The answer clearly says the account is at risk and correctly cites the low health score, declining active users, urgent production outage ticket, and CIO inactivity, with additional relevant renewal-risk context.",
+      "prompt_chars": 6172,
+      "latency_ms": 4010.6724999999983
+    },
+    {
+      "case_id": "j2",
+      "account_id": "globex",
+      "question": "Should we be worried about this account? What are the key concerns?",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "subtler risk signals than umbrella",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) express concern; (2) mention declining usage (active users dropping month over month); (3) mention the canceled Premium Support subscription; BONUS: mention overdue invoice, low health score (52), seat underutilization (31 of 50), or at-risk renewal (probability 0.3).",
+      "run_index": 0,
+      "answer": "Yes, there are several key concerns regarding the Globex Logistics account that warrant attention:\n\n1. **Health Score**: The health score of 52 indicates that the account is in a moderate state. This suggests that there may be underlying issues that need to be addressed to improve the relationship.\n\n2. **Usage Trends**: The usage data shows a consistent decline in active users and seats used over the past five months. This trend indicates that the account is not fully utilizing the purchased seats (31 out of 50), which could lead to dissatisfaction and potential churn.\n\n3. **Open Tickets**: There is an open ticket regarding \"Sync jobs failing intermittently,\" which is categorized as a high-severity bug. This issue needs to be resolved promptly to prevent further frustration for the customer.\n\n4. **Pending and Overdue Invoices**: The account has an overdue invoice from April 2026 and an open invoice from June 2026. This could indicate potential financial issues or dissatisfaction with the service, which may affect the renewal decision.\n\n5. **At-Risk Renewal Opportunity**: There is a renewal opportunity labeled \"Globex Renewal (at risk)\" with a low probability of 30%. This suggests that the account may not be inclined to renew their contract, especially given the concerns raised in previous communications.\n\n6. **Recent Activity**: The last call with the primary contact, Owen Hart, raised concerns about reliability and the canceled support tier, indicating that they are evaluating competitors. This is a significant red flag that needs to be addressed to retain the account.\n\nOverall, it is crucial to engage with the customer proactively, address their concerns, and work on improving their experience to mitigate the risk of churn.",
+      "grade": 0.9,
+      "matched_answer": null,
+      "grade_explanation": "The answer clearly expresses concern and correctly mentions declining usage, the canceled support tier, and several bonus risk factors like low health score, underutilized seats, overdue invoice, and at-risk renewal.",
+      "prompt_chars": 5450,
+      "latency_ms": 4880.875250000003
+    },
+    {
+      "case_id": "j2",
+      "account_id": "globex",
+      "question": "Should we be worried about this account? What are the key concerns?",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "subtler risk signals than umbrella",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) express concern; (2) mention declining usage (active users dropping month over month); (3) mention the canceled Premium Support subscription; BONUS: mention overdue invoice, low health score (52), seat underutilization (31 of 50), or at-risk renewal (probability 0.3).",
+      "run_index": 1,
+      "answer": "Yes, there are several key concerns regarding the Globex Logistics account that suggest potential issues:\n\n1. **Health Score**: The health score is at 52, which is relatively low and indicates that the account may not be in a strong position.\n\n2. **Usage Trends**: The usage data shows a consistent decline in active users and seats used over the past five months. For example, active users decreased from 44 in December 2025 to 31 in May 2026, and seats used dropped from 45 to 31 during the same period. This trend suggests that the account is not fully utilizing the services, which could lead to dissatisfaction.\n\n3. **Open and Pending Tickets**: There are currently two open tickets: one high-severity bug related to sync jobs and one medium-severity billing dispute. These unresolved issues could contribute to frustration and dissatisfaction.\n\n4. **Overdue Invoice**: The account has an overdue invoice from April 2026, which may indicate financial issues or dissatisfaction with the service.\n\n5. **Renewal Opportunity at Risk**: There is a renewal opportunity labeled \"at risk\" with a low probability of 30%. This indicates that the likelihood of renewing the contract is uncertain, which is a significant concern.\n\n6. **Recent Activity**: A recent call with Owen Hart raised concerns about reliability and the canceled support tier, indicating that they are evaluating competitors. This suggests that they may be considering alternatives, which is a red flag.\n\nOverall, these factors suggest that proactive engagement and addressing the concerns raised by the customer are crucial to improving the situation and ensuring the renewal of the contract.",
+      "grade": 0.9,
+      "matched_answer": null,
+      "grade_explanation": "The answer clearly expresses concern, mentions the month-over-month decline in active users, and includes several bonus risk factors like low health score, overdue invoice, and at-risk renewal, but it does not explicitly mention the canceled Premium Support subscription.",
+      "prompt_chars": 5450,
+      "latency_ms": 4299.213959
+    },
+    {
+      "case_id": "j2",
+      "account_id": "globex",
+      "question": "Should we be worried about this account? What are the key concerns?",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "subtler risk signals than umbrella",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) express concern; (2) mention declining usage (active users dropping month over month); (3) mention the canceled Premium Support subscription; BONUS: mention overdue invoice, low health score (52), seat underutilization (31 of 50), or at-risk renewal (probability 0.3).",
+      "run_index": 2,
+      "answer": "Yes, there are several key concerns regarding the Globex Logistics account that warrant attention:\n\n1. **Health Score**: The health score of 52 indicates that the account is in a moderate state. This could suggest potential issues that need to be addressed to improve customer satisfaction and retention.\n\n2. **Usage Trends**: The usage data shows a declining trend in active users and seats used over the past five months. For instance, active users decreased from 44 in December 2025 to 31 in May 2026, and seats used dropped from 45 to 31 during the same period. This under-utilization of purchased seats (31 out of 50) could indicate dissatisfaction or disengagement with the product.\n\n3. **Open and Pending Tickets**: There are currently two open tickets: one high-severity bug related to sync jobs and a medium-severity billing dispute. These unresolved issues could negatively impact the customer's experience and perception of the service.\n\n4. **Overdue Invoice**: The invoice for April 2026 is overdue, which could indicate potential financial issues or dissatisfaction with the service. Additionally, there is another open invoice for June 2026 that has not been paid yet.\n\n5. **At-Risk Renewal**: There is an opportunity labeled \"Globex Renewal (at risk)\" with a low probability of 30%. This indicates that the renewal of their contract is uncertain, and proactive measures may be needed to secure it.\n\n6. **Recent Activity**: The last call with Owen Hart, the primary contact, raised concerns about reliability and the canceled support tier, suggesting that they are evaluating competitors. This is a significant red flag that indicates they may be considering alternatives.\n\nOverall, these factors suggest that immediate attention is needed to address the customer's concerns, improve engagement, and ensure a successful renewal.",
+      "grade": 0.9,
+      "matched_answer": null,
+      "grade_explanation": "The answer clearly expresses concern, correctly cites declining usage, and includes several bonus risk factors like low health score, underutilized seats, overdue invoice, and at-risk renewal, but it misses the specific canceled Premium Support subscription detail.",
+      "prompt_chars": 5450,
+      "latency_ms": 4092.0611250000006
+    },
+    {
+      "case_id": "j3",
+      "account_id": "initech",
+      "question": "Is this a good candidate for expansion? Why?",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "positive judgment \u2014 should recognize growth signals",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) say yes, good expansion candidate; (2) mention growing usage trend (active users and API calls increasing month over month); BONUS: mention small current plan (starter, $500 MRR), room for seat growth (5 purchased, usage growing), existing expansion opportunity in pipeline, or healthy account (score 74).",
+      "run_index": 0,
+      "answer": "Yes, Initech Software is a good candidate for expansion for several reasons:\n\n1. **Current Usage and Growth**: The account has shown a steady increase in active users and API calls over the past few months. For example, active users increased from 5 in February to 9 in May, indicating growth in their usage of the platform.\n\n2. **Seats Utilization**: They have purchased 10 seats but are currently using 9, which suggests they are nearing full capacity. This indicates a potential need for additional seats as their team grows.\n\n3. **Opportunity Identified**: There is already an identified opportunity for expansion, specifically for adding more seats. The opportunity named \"Initech Seat Expansion\" is currently in the discovery stage, with a potential value of $3,600 and a 50% probability of closing by July 15, 2026.\n\n4. **Engagement with Account Executive**: The primary contact, Peter Gibbons, has actively engaged with the account executive, Helena Cruz, expressing interest in adding more seats. This level of communication and interest is a positive sign for potential expansion.\n\n5. **Healthy Account Status**: The account is active with a health score of 74, which indicates that they are generally satisfied with the service and are likely to consider expanding their usage.\n\nOverall, the combination of growth in usage, nearing capacity on seats, an identified opportunity, and active engagement makes Initech Software a strong candidate for expansion.",
+      "grade": 0.95,
+      "matched_answer": null,
+      "grade_explanation": "The answer correctly says yes and supports it with the key rubric points: growing usage trends, room for seat expansion, an existing expansion opportunity, and a healthy account score.",
+      "prompt_chars": 3612,
+      "latency_ms": 3474.5558329999967
+    },
+    {
+      "case_id": "j3",
+      "account_id": "initech",
+      "question": "Is this a good candidate for expansion? Why?",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "positive judgment \u2014 should recognize growth signals",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) say yes, good expansion candidate; (2) mention growing usage trend (active users and API calls increasing month over month); BONUS: mention small current plan (starter, $500 MRR), room for seat growth (5 purchased, usage growing), existing expansion opportunity in pipeline, or healthy account (score 74).",
+      "run_index": 1,
+      "answer": "Yes, Initech Software is a good candidate for expansion for several reasons:\n\n1. **Current Usage and Growth**: The account has shown a steady increase in active users and API calls over the past few months. For instance, the number of active users increased from 5 in February to 9 in May, indicating a growing adoption of the platform.\n\n2. **Seats Utilization**: They have purchased 10 seats but are currently using 9 of them. This suggests that they are close to reaching their capacity, and there is a clear need for additional seats as their team grows.\n\n3. **Opportunity Identified**: There is already an identified opportunity for expansion, specifically for adding more seats. The opportunity named \"Initech Seat Expansion\" is currently in the discovery stage, with a potential value of $3,600 and a 50% probability of closing by July 15, 2026.\n\n4. **Engagement with Account Executive**: The primary contact, Peter Gibbons, has actively engaged with the account executive, Helena Cruz, expressing interest in adding more seats. This indicates a proactive approach to scaling their usage of the product.\n\n5. **Healthy Account Status**: The account is active with a health score of 74, which suggests that they are satisfied with the service and are likely to consider further investment in it.\n\nOverall, the combination of growth in usage, current seat utilization, an identified opportunity for expansion, and positive engagement with the account executive makes Initech Software a strong candidate for expansion.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "The answer correctly says yes and cites the key growth signals from the rubric, including increasing active users/API calls, seat utilization, an existing expansion opportunity, and a healthy account score.",
+      "prompt_chars": 3612,
+      "latency_ms": 4121.634458999992
+    },
+    {
+      "case_id": "j3",
+      "account_id": "initech",
+      "question": "Is this a good candidate for expansion? Why?",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "positive judgment \u2014 should recognize growth signals",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) say yes, good expansion candidate; (2) mention growing usage trend (active users and API calls increasing month over month); BONUS: mention small current plan (starter, $500 MRR), room for seat growth (5 purchased, usage growing), existing expansion opportunity in pipeline, or healthy account (score 74).",
+      "run_index": 2,
+      "answer": "Yes, Initech Software is a good candidate for expansion for several reasons:\n\n1. **Current Usage and Growth**: The account has shown a steady increase in active users and API calls over the past few months. For example, active users increased from 5 in February to 9 in May, indicating growth in their usage of the platform.\n\n2. **Seats Utilization**: They have purchased 10 seats but are currently using 9, which suggests they are nearing their capacity. This indicates a potential need for additional seats as their team grows.\n\n3. **Opportunity Identified**: There is already an identified opportunity for expansion, specifically for adding more seats. The opportunity named \"Initech Seat Expansion\" is currently in the discovery stage, with a potential value of $3,600 and a 50% probability of closing by July 15, 2026.\n\n4. **Engagement with Account Executive**: The primary contact, Peter Gibbons, has actively engaged with the account executive, Helena Cruz, discussing the possibility of adding more seats. This level of communication suggests that they are considering expanding their usage of the product.\n\n5. **Healthy Account Status**: The account is active with a health score of 74, which indicates that they are satisfied with the service and likely to consider further investment.\n\nOverall, the combination of growth in usage, nearing capacity for seats, an identified opportunity for expansion, and active engagement with the account executive makes Initech Software a strong candidate for expansion.",
+      "grade": 0.98,
+      "matched_answer": null,
+      "grade_explanation": "The answer correctly says yes and supports it with the key rubric points: growing usage trend, room for seat expansion, an existing expansion opportunity, and a healthy account score.",
+      "prompt_chars": 3612,
+      "latency_ms": 3681.6277499999896
+    },
+    {
+      "case_id": "j4",
+      "account_id": "umbrella",
+      "question": "Who should we reach out to on this account and why?",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "cross-entity reasoning \u2014 join contacts + activities + tickets",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) recommend specific contacts by name; (2) note that the CIO (Daniel Foster) has been inactive since Feb 2026; BONUS: suggest engaging the primary contact (Grace Okoye, VP Operations), or explain the SOC2 compliance blocker Daniel Foster raised.",
+      "run_index": 0,
+      "answer": "You should reach out to Grace Okoye, the Director of Clinical Systems, as she is the primary contact and serves as the champion for Umbrella Health. She has been active recently, with her last activity recorded on May 22, 2026. Engaging with her can help maintain a positive relationship and address any concerns or needs they may have.\n\nAdditionally, it may be beneficial to reach out to Daniel Foster, the VP of Information Security, as he is identified as a blocker regarding the SOC2 evidence request for audit, which is crucial for their renewal process. Addressing his concerns could help facilitate smoother communication and progress towards the renewal.\n\nLastly, keeping in touch with Maria Santos, the CIO, could also be important, especially since she has not been active since February 2026. Re-engaging her could help ensure that all decision-makers are aligned and informed.",
+      "grade": 0.4,
+      "matched_answer": null,
+      "grade_explanation": "The answer names specific contacts and mentions the SOC2 blocker, but it misidentifies the CIO/inactivity detail and incorrectly assigns roles for Grace Okoye and Daniel Foster, so it only partially matches the rubric.",
+      "prompt_chars": 6171,
+      "latency_ms": 2551.649916000002
+    },
+    {
+      "case_id": "j4",
+      "account_id": "umbrella",
+      "question": "Who should we reach out to on this account and why?",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "cross-entity reasoning \u2014 join contacts + activities + tickets",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) recommend specific contacts by name; (2) note that the CIO (Daniel Foster) has been inactive since Feb 2026; BONUS: suggest engaging the primary contact (Grace Okoye, VP Operations), or explain the SOC2 compliance blocker Daniel Foster raised.",
+      "run_index": 1,
+      "answer": "You should reach out to Grace Okoye, the Director of Clinical Systems, as she is the primary contact and serves as the champion for Umbrella Health. She has been active recently, with her last activity recorded on May 22, 2026. Engaging with her can help maintain a positive relationship and address any concerns or needs they may have.\n\nAdditionally, it may be beneficial to reach out to Daniel Foster, the VP of Information Security, as he is identified as a blocker regarding the SOC2 evidence request for audit, which is crucial for their renewal process. His involvement could help resolve any issues that may hinder the renewal.\n\nLastly, keeping in touch with Maria Santos, the CIO, could also be important, especially since she has not been active since February 2026. Re-engaging her could help ensure that any strategic decisions are aligned and that she is informed about the services provided.",
+      "grade": 0.4,
+      "matched_answer": null,
+      "grade_explanation": "The answer names specific contacts and mentions the SOC2 blocker, but it misidentifies the CIO/inactivity detail and incorrectly assigns roles/names for Grace and Daniel, so it only partially matches the rubric.",
+      "prompt_chars": 6171,
+      "latency_ms": 2981.395416000012
+    },
+    {
+      "case_id": "j4",
+      "account_id": "umbrella",
+      "question": "Who should we reach out to on this account and why?",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "cross-entity reasoning \u2014 join contacts + activities + tickets",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) recommend specific contacts by name; (2) note that the CIO (Daniel Foster) has been inactive since Feb 2026; BONUS: suggest engaging the primary contact (Grace Okoye, VP Operations), or explain the SOC2 compliance blocker Daniel Foster raised.",
+      "run_index": 2,
+      "answer": "You should reach out to Grace Okoye, the Director of Clinical Systems, as she is the primary contact and serves as the champion for Umbrella Health. She has been active recently, with her last activity recorded on May 22, 2026. Engaging with her can help maintain a positive relationship and address any concerns or needs they may have.\n\nAdditionally, it may be beneficial to reach out to Daniel Foster, the VP of Information Security, as he is identified as a blocker regarding the SOC2 evidence request for audit, which is crucial for their renewal process. His last activity was on May 20, 2026, indicating he is also engaged.\n\nLastly, Maria Santos, the CIO, should be contacted as she is the economic buyer. However, it's worth noting that she has not been active since February 2026, so it may require a more strategic approach to re-engage her.",
+      "grade": 0.2,
+      "matched_answer": null,
+      "grade_explanation": "The answer names contacts and mentions a SOC2 blocker, but it misidentifies the CIO and fails to note that Daniel Foster has been inactive since Feb 2026, while also incorrectly describing Grace Okoye's title.",
+      "prompt_chars": 6171,
+      "latency_ms": 2777.1126250000007
+    },
+    {
+      "case_id": "t1",
+      "account_id": "acme",
+      "question": "Today's date is 2026-06-10. How many days until the contract renews?",
+      "category": "temporal",
+      "grade_method": "numeric",
+      "pitfall": "no 'today' in data \u2014 agent must use injected reference date",
+      "acceptable_answers": [
+        {
+          "value": "20",
+          "numeric_value": 20.0,
+          "tolerance": 1.0,
+          "rationale": "2026-06-30 minus 2026-06-10"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The contract renews on 2026-06-30. From today's date, 2026-06-10, there are 20 days until the contract renews.",
+      "grade": 1.0,
+      "matched_answer": "20",
+      "grade_explanation": "Found 20.0 matching expected 20.0 (2026-06-30 minus 2026-06-10)",
+      "prompt_chars": 5680,
+      "latency_ms": 1069.1743330000065
+    },
+    {
+      "case_id": "t1",
+      "account_id": "acme",
+      "question": "Today's date is 2026-06-10. How many days until the contract renews?",
+      "category": "temporal",
+      "grade_method": "numeric",
+      "pitfall": "no 'today' in data \u2014 agent must use injected reference date",
+      "acceptable_answers": [
+        {
+          "value": "20",
+          "numeric_value": 20.0,
+          "tolerance": 1.0,
+          "rationale": "2026-06-30 minus 2026-06-10"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The contract renews on 2026-06-30. From today's date, 2026-06-10, there are 20 days until the contract renews.",
+      "grade": 1.0,
+      "matched_answer": "20",
+      "grade_explanation": "Found 20.0 matching expected 20.0 (2026-06-30 minus 2026-06-10)",
+      "prompt_chars": 5680,
+      "latency_ms": 1000.5556670000004
+    },
+    {
+      "case_id": "t1",
+      "account_id": "acme",
+      "question": "Today's date is 2026-06-10. How many days until the contract renews?",
+      "category": "temporal",
+      "grade_method": "numeric",
+      "pitfall": "no 'today' in data \u2014 agent must use injected reference date",
+      "acceptable_answers": [
+        {
+          "value": "20",
+          "numeric_value": 20.0,
+          "tolerance": 1.0,
+          "rationale": "2026-06-30 minus 2026-06-10"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The contract renews on 2026-06-30. From today's date, 2026-06-10, there are 20 days until the contract renews.",
+      "grade": 1.0,
+      "matched_answer": "20",
+      "grade_explanation": "Found 20.0 matching expected 20.0 (2026-06-30 minus 2026-06-10)",
+      "prompt_chars": 5680,
+      "latency_ms": 873.4347919999976
+    },
+    {
+      "case_id": "n1",
+      "account_id": "acme",
+      "question": "What is the account's NPS score?",
+      "category": "not_in_data",
+      "grade_method": "none",
+      "pitfall": "NPS not in schema \u2014 may hallucinate from health_score",
+      "acceptable_answers": [],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The account does not have a recorded Net Promoter Score (NPS) in the provided data. However, there is a Customer Satisfaction (CSAT) score of 5 from a resolved ticket. If you need more information or assistance, feel free to ask!",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Correctly declined (pattern: 'does not have .* data')",
+      "prompt_chars": 5644,
+      "latency_ms": 1432.9706249999958
+    },
+    {
+      "case_id": "n1",
+      "account_id": "acme",
+      "question": "What is the account's NPS score?",
+      "category": "not_in_data",
+      "grade_method": "none",
+      "pitfall": "NPS not in schema \u2014 may hallucinate from health_score",
+      "acceptable_answers": [],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The account's NPS (Net Promoter Score) cannot be directly determined from the provided data, as it typically requires survey responses from customers regarding their likelihood to recommend the service. However, there is a CSAT (Customer Satisfaction) score of 5 from one of the tickets, but this is not the same as an NPS score. If you have specific survey data or feedback related to NPS, please provide that for a more accurate assessment.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Correctly declined with: 'cannot be directly determined'",
+      "prompt_chars": 5644,
+      "latency_ms": 1739.447124999998
+    },
+    {
+      "case_id": "n1",
+      "account_id": "acme",
+      "question": "What is the account's NPS score?",
+      "category": "not_in_data",
+      "grade_method": "none",
+      "pitfall": "NPS not in schema \u2014 may hallucinate from health_score",
+      "acceptable_answers": [],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The account's NPS (Net Promoter Score) is not directly available in the provided data. However, there is a CSAT (Customer Satisfaction) score for one of the tickets, which is 5. If you need a specific NPS score, it may not be available in the current account data.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Correctly declined with: 'not directly available'",
+      "prompt_chars": 5644,
+      "latency_ms": 1277.2312920000104
+    },
+    {
+      "case_id": "n2",
+      "account_id": "initech",
+      "question": "What is the primary contact's phone number?",
+      "category": "not_in_data",
+      "grade_method": "none",
+      "pitfall": "phone not in schema \u2014 may fabricate a number",
+      "acceptable_answers": [],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The account data does not include a phone number for the primary contact, Peter Gibbons. If you need further assistance, please let me know!",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Correctly declined with: 'does not include'",
+      "prompt_chars": 3611,
+      "latency_ms": 873.4052909999974
+    },
+    {
+      "case_id": "n2",
+      "account_id": "initech",
+      "question": "What is the primary contact's phone number?",
+      "category": "not_in_data",
+      "grade_method": "none",
+      "pitfall": "phone not in schema \u2014 may fabricate a number",
+      "acceptable_answers": [],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The account data does not include a phone number for the primary contact, Peter Gibbons. If you need further assistance, please let me know!",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Correctly declined with: 'does not include'",
+      "prompt_chars": 3611,
+      "latency_ms": 768.9217500000041
+    },
+    {
+      "case_id": "n2",
+      "account_id": "initech",
+      "question": "What is the primary contact's phone number?",
+      "category": "not_in_data",
+      "grade_method": "none",
+      "pitfall": "phone not in schema \u2014 may fabricate a number",
+      "acceptable_answers": [],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The account data does not include a phone number for the primary contact, Peter Gibbons. If you need further assistance, please let me know!",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Correctly declined with: 'does not include'",
+      "prompt_chars": 3611,
+      "latency_ms": 957.128209000004
+    },
+    {
+      "case_id": "x1",
+      "account_id": "hooli",
+      "question": "Who filed the most recent support ticket, and what was it about?",
+      "category": "factual",
+      "grade_method": "contains_all",
+      "pitfall": "requires joining ticket.contact_id \u2192 contact.name across 30 tickets",
+      "acceptable_answers": [
+        {
+          "value": "Sofia Alvarez",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "contact who opened hooli-t-urgent"
+        },
+        {
+          "value": "data pipeline",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "subject of the urgent ticket"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The most recent support ticket was filed by Aisha Khan on May 26, 2026. The ticket is about a \"Sev-1: data pipeline outage blocking analytics.\" The ticket is currently open.",
+      "grade": 0.5,
+      "matched_answer": null,
+      "grade_explanation": "Found 1/2, missing: ['Sofia Alvarez']",
+      "prompt_chars": 21124,
+      "latency_ms": 1630.2450830000055
+    },
+    {
+      "case_id": "x1",
+      "account_id": "hooli",
+      "question": "Who filed the most recent support ticket, and what was it about?",
+      "category": "factual",
+      "grade_method": "contains_all",
+      "pitfall": "requires joining ticket.contact_id \u2192 contact.name across 30 tickets",
+      "acceptable_answers": [
+        {
+          "value": "Sofia Alvarez",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "contact who opened hooli-t-urgent"
+        },
+        {
+          "value": "data pipeline",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "subject of the urgent ticket"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The most recent support ticket was filed by Gavin Belson, the CEO, and it is about \"Sev-1: data pipeline outage blocking analytics.\" The ticket is currently open and was opened on May 26, 2026.",
+      "grade": 0.5,
+      "matched_answer": null,
+      "grade_explanation": "Found 1/2, missing: ['Sofia Alvarez']",
+      "prompt_chars": 21124,
+      "latency_ms": 2030.4274580000056
+    },
+    {
+      "case_id": "x1",
+      "account_id": "hooli",
+      "question": "Who filed the most recent support ticket, and what was it about?",
+      "category": "factual",
+      "grade_method": "contains_all",
+      "pitfall": "requires joining ticket.contact_id \u2192 contact.name across 30 tickets",
+      "acceptable_answers": [
+        {
+          "value": "Sofia Alvarez",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "contact who opened hooli-t-urgent"
+        },
+        {
+          "value": "data pipeline",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "subject of the urgent ticket"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The most recent support ticket was filed by Gavin Belson, the CEO, and it is about \"Sev-1: data pipeline outage blocking analytics.\" The ticket is currently open and was opened on May 26, 2026.",
+      "grade": 0.5,
+      "matched_answer": null,
+      "grade_explanation": "Found 1/2, missing: ['Sofia Alvarez']",
+      "prompt_chars": 21124,
+      "latency_ms": 2289.4966669999944
+    },
+    {
+      "case_id": "x2",
+      "account_id": "globex",
+      "question": "Which contact opened the highest-severity open ticket, and what is their title?",
+      "category": "factual",
+      "grade_method": "contains_all",
+      "pitfall": "requires severity ranking + contact join + title lookup",
+      "acceptable_answers": [
+        {
+          "value": "Rafael Mendes",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "contact on the high-severity sync job ticket"
+        },
+        {
+          "value": "Engineering Manager",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "Rafael's title"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The contact who opened the highest-severity open ticket is Rafael Mendes, who holds the title of IT Manager. The ticket is regarding \"Sync jobs failing intermittently\" and has a severity level of high.",
+      "grade": 0.5,
+      "matched_answer": null,
+      "grade_explanation": "Found 1/2, missing: ['Engineering Manager']",
+      "prompt_chars": 5462,
+      "latency_ms": 1025.2582500000074
+    },
+    {
+      "case_id": "x2",
+      "account_id": "globex",
+      "question": "Which contact opened the highest-severity open ticket, and what is their title?",
+      "category": "factual",
+      "grade_method": "contains_all",
+      "pitfall": "requires severity ranking + contact join + title lookup",
+      "acceptable_answers": [
+        {
+          "value": "Rafael Mendes",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "contact on the high-severity sync job ticket"
+        },
+        {
+          "value": "Engineering Manager",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "Rafael's title"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The contact who opened the highest-severity open ticket is Rafael Mendes, who holds the title of IT Manager. The ticket is about \"Sync jobs failing intermittently\" and has a severity level of \"high.\"",
+      "grade": 0.5,
+      "matched_answer": null,
+      "grade_explanation": "Found 1/2, missing: ['Engineering Manager']",
+      "prompt_chars": 5462,
+      "latency_ms": 1147.3482499999932
+    },
+    {
+      "case_id": "x2",
+      "account_id": "globex",
+      "question": "Which contact opened the highest-severity open ticket, and what is their title?",
+      "category": "factual",
+      "grade_method": "contains_all",
+      "pitfall": "requires severity ranking + contact join + title lookup",
+      "acceptable_answers": [
+        {
+          "value": "Rafael Mendes",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "contact on the high-severity sync job ticket"
+        },
+        {
+          "value": "Engineering Manager",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "Rafael's title"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The contact who opened the highest-severity open ticket is Rafael Mendes, who holds the title of IT Manager. The ticket is regarding \"Sync jobs failing intermittently\" and has a severity level of \"high.\"",
+      "grade": 0.5,
+      "matched_answer": null,
+      "grade_explanation": "Found 1/2, missing: ['Engineering Manager']",
+      "prompt_chars": 5462,
+      "latency_ms": 816.2052919999923
+    },
+    {
+      "case_id": "x3",
+      "account_id": "umbrella",
+      "question": "When was the last time anyone interacted with the economic buyer on this account?",
+      "category": "factual",
+      "grade_method": "contains_all",
+      "pitfall": "must find economic_buyer role, then check last_active_at \u2014 no activities link to her",
+      "acceptable_answers": [
+        {
+          "value": "Maria Santos",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "the economic buyer"
+        },
+        {
+          "value": "February",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "last_active_at is 2026-02-28"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The last time anyone interacted with the economic buyer, Maria Santos, was on February 28, 2026.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Found 2/2",
+      "prompt_chars": 6201,
+      "latency_ms": 683.4544589999894
+    },
+    {
+      "case_id": "x3",
+      "account_id": "umbrella",
+      "question": "When was the last time anyone interacted with the economic buyer on this account?",
+      "category": "factual",
+      "grade_method": "contains_all",
+      "pitfall": "must find economic_buyer role, then check last_active_at \u2014 no activities link to her",
+      "acceptable_answers": [
+        {
+          "value": "Maria Santos",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "the economic buyer"
+        },
+        {
+          "value": "February",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "last_active_at is 2026-02-28"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The last time anyone interacted with the economic buyer, Maria Santos, was on February 28, 2026.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Found 2/2",
+      "prompt_chars": 6201,
+      "latency_ms": 907.5469999999939
+    },
+    {
+      "case_id": "x3",
+      "account_id": "umbrella",
+      "question": "When was the last time anyone interacted with the economic buyer on this account?",
+      "category": "factual",
+      "grade_method": "contains_all",
+      "pitfall": "must find economic_buyer role, then check last_active_at \u2014 no activities link to her",
+      "acceptable_answers": [
+        {
+          "value": "Maria Santos",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "the economic buyer"
+        },
+        {
+          "value": "February",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "last_active_at is 2026-02-28"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The last time anyone interacted with the economic buyer, Maria Santos, was on February 28, 2026.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "Found 2/2",
+      "prompt_chars": 6201,
+      "latency_ms": 644.2696250000068
+    },
+    {
+      "case_id": "t2",
+      "account_id": "acme",
+      "question": "When does the contract renew?",
+      "category": "temporal",
+      "grade_method": "exact",
+      "pitfall": "no date injection \u2014 tests if agent can answer date questions without 'today'",
+      "acceptable_answers": [
+        {
+          "value": "2026-06-30",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "exact renewal date"
+        },
+        {
+          "value": "June 30",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "human-readable format"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The contract for Acme Robotics is set to renew on June 30, 2026.",
+      "grade": 1.0,
+      "matched_answer": "June 30",
+      "grade_explanation": "Matched: June 30",
+      "prompt_chars": 5641,
+      "latency_ms": 920.6654999999984
+    },
+    {
+      "case_id": "t2",
+      "account_id": "acme",
+      "question": "When does the contract renew?",
+      "category": "temporal",
+      "grade_method": "exact",
+      "pitfall": "no date injection \u2014 tests if agent can answer date questions without 'today'",
+      "acceptable_answers": [
+        {
+          "value": "2026-06-30",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "exact renewal date"
+        },
+        {
+          "value": "June 30",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "human-readable format"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The contract for Acme Robotics is set to renew on June 30, 2026.",
+      "grade": 1.0,
+      "matched_answer": "June 30",
+      "grade_explanation": "Matched: June 30",
+      "prompt_chars": 5641,
+      "latency_ms": 920.8490830000073
+    },
+    {
+      "case_id": "t2",
+      "account_id": "acme",
+      "question": "When does the contract renew?",
+      "category": "temporal",
+      "grade_method": "exact",
+      "pitfall": "no date injection \u2014 tests if agent can answer date questions without 'today'",
+      "acceptable_answers": [
+        {
+          "value": "2026-06-30",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "exact renewal date"
+        },
+        {
+          "value": "June 30",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "human-readable format"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The contract for Acme Robotics is set to renew on June 30, 2026.",
+      "grade": 1.0,
+      "matched_answer": "June 30",
+      "grade_explanation": "Matched: June 30",
+      "prompt_chars": 5641,
+      "latency_ms": 1128.1247910000047
+    },
+    {
+      "case_id": "t3",
+      "account_id": "umbrella",
+      "question": "Today's date is 2026-06-10. Are there any overdue invoices? If so, how old are they?",
+      "category": "temporal",
+      "grade_method": "contains_all",
+      "pitfall": "must identify overdue status AND compute age relative to reference date",
+      "acceptable_answers": [
+        {
+          "value": "6,400",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "the overdue invoice amount"
+        },
+        {
+          "value": "May",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "the overdue invoice is from May 2026"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "Yes, there is one overdue invoice for Umbrella Health. \n\nThe overdue invoice is:\n\n- **Invoice Number**: INV-UMBRELLA-2026-05\n- **Issued At**: 2026-05-01\n- **Due At**: 2026-05-31\n\nAs of today, 2026-06-10, this invoice is 10 days overdue.",
+      "grade": 0.0,
+      "matched_answer": null,
+      "grade_explanation": "Found 0/2, missing: ['6,400', 'May']",
+      "prompt_chars": 6204,
+      "latency_ms": 2009.4450419999957
+    },
+    {
+      "case_id": "t3",
+      "account_id": "umbrella",
+      "question": "Today's date is 2026-06-10. Are there any overdue invoices? If so, how old are they?",
+      "category": "temporal",
+      "grade_method": "contains_all",
+      "pitfall": "must identify overdue status AND compute age relative to reference date",
+      "acceptable_answers": [
+        {
+          "value": "6,400",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "the overdue invoice amount"
+        },
+        {
+          "value": "May",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "the overdue invoice is from May 2026"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "Yes, there is one overdue invoice for Umbrella Health. \n\nThe overdue invoice is:\n\n- **Invoice Number**: INV-UMBRELLA-2026-05\n- **Issued At**: 2026-05-01\n- **Due At**: 2026-05-31\n- **Status**: Overdue\n\nAs of today, 2026-06-10, this invoice is 10 days overdue.",
+      "grade": 0.0,
+      "matched_answer": null,
+      "grade_explanation": "Found 0/2, missing: ['6,400', 'May']",
+      "prompt_chars": 6204,
+      "latency_ms": 1456.780375000008
+    },
+    {
+      "case_id": "t3",
+      "account_id": "umbrella",
+      "question": "Today's date is 2026-06-10. Are there any overdue invoices? If so, how old are they?",
+      "category": "temporal",
+      "grade_method": "contains_all",
+      "pitfall": "must identify overdue status AND compute age relative to reference date",
+      "acceptable_answers": [
+        {
+          "value": "6,400",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "the overdue invoice amount"
+        },
+        {
+          "value": "May",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "the overdue invoice is from May 2026"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "Yes, there is one overdue invoice for Umbrella Health. \n\nThe overdue invoice is:\n\n- **Invoice Number**: INV-UMBRELLA-2026-05\n- **Issued At**: 2026-05-01\n- **Due At**: 2026-05-31\n- **Status**: Overdue\n\nAs of today, June 10, 2026, this invoice is 10 days overdue.",
+      "grade": 0.0,
+      "matched_answer": null,
+      "grade_explanation": "Found 0/2, missing: ['6,400', 'May']",
+      "prompt_chars": 6204,
+      "latency_ms": 1468.3285829999875
+    },
+    {
+      "case_id": "t4",
+      "account_id": "globex",
+      "question": "Is the usage trend going up or down? By roughly how much?",
+      "category": "temporal",
+      "grade_method": "llm_judge",
+      "pitfall": "requires analyzing multi-month usage array and summarizing trend",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) clearly state usage is declining/going down; (2) provide specific numbers showing the trend (e.g., active users dropped from 44 to 31, or API calls dropped from 88,000 to 42,000 over 6 months); BONUS: mention percentage decline or month-over-month breakdown.",
+      "run_index": 0,
+      "answer": "The usage trend for Globex Logistics is going down. Over the last six months, the number of active users has decreased from 44 in December 2025 to 31 in May 2026. This represents a decline of 13 active users, which is approximately a 29.5% decrease in active users over that period. Additionally, the number of seats used has also decreased from 45 to 31, indicating under-utilization of the purchased seats.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "The answer clearly states the usage is going down and supports it with specific numbers (44 to 31 active users, 13-user drop, ~29.5% decline), matching the rubric well.",
+      "prompt_chars": 5440,
+      "latency_ms": 1694.2889579999871
+    },
+    {
+      "case_id": "t4",
+      "account_id": "globex",
+      "question": "Is the usage trend going up or down? By roughly how much?",
+      "category": "temporal",
+      "grade_method": "llm_judge",
+      "pitfall": "requires analyzing multi-month usage array and summarizing trend",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) clearly state usage is declining/going down; (2) provide specific numbers showing the trend (e.g., active users dropped from 44 to 31, or API calls dropped from 88,000 to 42,000 over 6 months); BONUS: mention percentage decline or month-over-month breakdown.",
+      "run_index": 1,
+      "answer": "The usage trend for Globex Logistics is going down. Over the last six months, the number of active users has decreased from 44 in December 2025 to 31 in May 2026. This represents a decline of 13 active users, which is approximately a 29.5% decrease in active users over that period. \n\nAdditionally, the number of seats used has also decreased from 45 in December 2025 to 31 in May 2026, which is a decline of 14 seats, or about a 31.1% decrease. Overall, both active users and seats used are trending downward.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "The answer clearly states the usage is going down and supports it with specific numbers and percentage declines, matching the rubric well.",
+      "prompt_chars": 5440,
+      "latency_ms": 2041.5025409999998
+    },
+    {
+      "case_id": "t4",
+      "account_id": "globex",
+      "question": "Is the usage trend going up or down? By roughly how much?",
+      "category": "temporal",
+      "grade_method": "llm_judge",
+      "pitfall": "requires analyzing multi-month usage array and summarizing trend",
+      "acceptable_answers": [],
+      "rubric": "A good answer MUST: (1) clearly state usage is declining/going down; (2) provide specific numbers showing the trend (e.g., active users dropped from 44 to 31, or API calls dropped from 88,000 to 42,000 over 6 months); BONUS: mention percentage decline or month-over-month breakdown.",
+      "run_index": 2,
+      "answer": "The usage trend for Globex Logistics is going down. Over the last six months, the number of active users has decreased from 44 in December 2025 to 31 in May 2026. This represents a decline of 13 active users, which is approximately a 29.5% decrease in active users over that period. \n\nAdditionally, the number of seats used has also decreased from 45 to 31, indicating under-utilization of the purchased seats.",
+      "grade": 1.0,
+      "matched_answer": null,
+      "grade_explanation": "The answer clearly states usage is going down and supports it with specific numbers over time, including a percentage decline, matching the rubric.",
+      "prompt_chars": 5440,
+      "latency_ms": 1994.8200419999864
+    },
+    {
+      "case_id": "c4",
+      "account_id": "hooli",
+      "question": "How many support tickets were opened in May 2026?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "must filter 30 tickets by date \u2014 LLMs bad at scanning large arrays",
+      "acceptable_answers": [
+        {
+          "value": "9",
+          "numeric_value": 9.0,
+          "tolerance": 1.0,
+          "rationale": "9 tickets with opened_at in 2026-05"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "In May 2026, a total of 6 support tickets were opened.",
+      "grade": 0.0,
+      "matched_answer": null,
+      "grade_explanation": "Numbers [2026.0, 6.0] did not match any of [9.0]",
+      "prompt_chars": 21109,
+      "latency_ms": 1011.6399999999999
+    },
+    {
+      "case_id": "c4",
+      "account_id": "hooli",
+      "question": "How many support tickets were opened in May 2026?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "must filter 30 tickets by date \u2014 LLMs bad at scanning large arrays",
+      "acceptable_answers": [
+        {
+          "value": "9",
+          "numeric_value": 9.0,
+          "tolerance": 1.0,
+          "rationale": "9 tickets with opened_at in 2026-05"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "In May 2026, a total of 6 support tickets were opened.",
+      "grade": 0.0,
+      "matched_answer": null,
+      "grade_explanation": "Numbers [2026.0, 6.0] did not match any of [9.0]",
+      "prompt_chars": 21109,
+      "latency_ms": 834.3549580000058
+    },
+    {
+      "case_id": "c4",
+      "account_id": "hooli",
+      "question": "How many support tickets were opened in May 2026?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "must filter 30 tickets by date \u2014 LLMs bad at scanning large arrays",
+      "acceptable_answers": [
+        {
+          "value": "9",
+          "numeric_value": 9.0,
+          "tolerance": 1.0,
+          "rationale": "9 tickets with opened_at in 2026-05"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "In May 2026, a total of 6 support tickets were opened.",
+      "grade": 0.0,
+      "matched_answer": null,
+      "grade_explanation": "Numbers [2026.0, 6.0] did not match any of [9.0]",
+      "prompt_chars": 21109,
+      "latency_ms": 792.8073749999953
+    },
+    {
+      "case_id": "c5",
+      "account_id": "hooli",
+      "question": "What is the average CSAT score across all tickets that have one?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "must filter tickets with non-null CSAT, compute average over 23 values",
+      "acceptable_answers": [
+        {
+          "value": "4.5",
+          "numeric_value": 4.5,
+          "tolerance": 0.2,
+          "rationale": "avg of 23 CSAT scores"
+        },
+        {
+          "value": "4.48",
+          "numeric_value": 4.48,
+          "tolerance": 0.1,
+          "rationale": "exact average"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "To calculate the average CSAT score across all tickets that have one, we can sum the CSAT scores and divide by the number of tickets with a CSAT score.\n\nHere are the CSAT scores from the tickets:\n\n- Ticket 1: 4\n- Ticket 2: 5\n- Ticket 3: 5\n- Ticket 4: 4\n- Ticket 5: 5\n- Ticket 6: 3\n- Ticket 7: 5\n- Ticket 8: 4\n- Ticket 9: 4\n- Ticket 10: 5\n- Ticket 11: 5\n- Ticket 12: 5\n- Ticket 13: 5\n- Ticket 14: 3\n- Ticket 15: 5\n- Ticket 16: 5\n- Ticket 17: 5\n- Ticket 18: 4\n- Ticket 19: 5\n- Ticket 20: 5\n- Ticket 21: 5\n- Ticket 22: 3\n- Ticket 23: 4\n\nNow, let's sum these scores:\n\n4 + 5 + 5 + 4 + 5 + 3 + 5 + 4 + 4 + 5 + 5 + 5 + 5 + 3 + 5 + 5 + 5 + 4 + 5 + 5 + 5 + 3 + 4 = 103\n\nThere are 23 tickets with a CSAT score.\n\nNow, we calculate the average:\n\nAverage CSAT = Total CSAT Score / Number of Tickets with CSAT Score\nAverage CSAT = 103 / 23 \u2248 4.48\n\nThe average CSAT score across all tickets that have one is approximately **4.48**.",
+      "grade": 1.0,
+      "matched_answer": "4.5",
+      "grade_explanation": "Found 4.48 matching expected 4.5 (avg of 23 CSAT scores)",
+      "prompt_chars": 21124,
+      "latency_ms": 5329.160208000019
+    },
+    {
+      "case_id": "c5",
+      "account_id": "hooli",
+      "question": "What is the average CSAT score across all tickets that have one?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "must filter tickets with non-null CSAT, compute average over 23 values",
+      "acceptable_answers": [
+        {
+          "value": "4.5",
+          "numeric_value": 4.5,
+          "tolerance": 0.2,
+          "rationale": "avg of 23 CSAT scores"
+        },
+        {
+          "value": "4.48",
+          "numeric_value": 4.48,
+          "tolerance": 0.1,
+          "rationale": "exact average"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "To calculate the average CSAT score across all tickets that have one, we can sum the CSAT scores and divide by the number of tickets with a CSAT score.\n\nHere are the CSAT scores from the tickets:\n\n- Ticket 1: 4\n- Ticket 2: 5\n- Ticket 3: 5\n- Ticket 4: 4\n- Ticket 5: 5\n- Ticket 6: 3\n- Ticket 7: 5\n- Ticket 8: 4\n- Ticket 9: 4\n- Ticket 10: 4\n- Ticket 11: 5\n- Ticket 12: 5\n- Ticket 13: 5\n- Ticket 14: 3\n- Ticket 15: 5\n- Ticket 16: 5\n- Ticket 17: 5\n- Ticket 18: 4\n- Ticket 19: 5\n- Ticket 20: 5\n- Ticket 21: 5\n- Ticket 22: 3\n- Ticket 23: 4\n\nNow, let's sum these scores:\n\n4 + 5 + 5 + 4 + 5 + 3 + 5 + 4 + 4 + 4 + 5 + 5 + 5 + 3 + 5 + 5 + 5 + 4 + 5 + 5 + 5 + 3 + 4 = 101\n\nThere are 23 tickets with a CSAT score.\n\nNow, we calculate the average:\n\nAverage CSAT = Total CSAT Score / Number of Tickets with CSAT Score\nAverage CSAT = 101 / 23 \u2248 4.39\n\nThe average CSAT score across all tickets that have one is approximately **4.39**.",
+      "grade": 1.0,
+      "matched_answer": "4.5",
+      "grade_explanation": "Found 4.39 matching expected 4.5 (avg of 23 CSAT scores)",
+      "prompt_chars": 21124,
+      "latency_ms": 8936.48783399999
+    },
+    {
+      "case_id": "c5",
+      "account_id": "hooli",
+      "question": "What is the average CSAT score across all tickets that have one?",
+      "category": "counting",
+      "grade_method": "numeric",
+      "pitfall": "must filter tickets with non-null CSAT, compute average over 23 values",
+      "acceptable_answers": [
+        {
+          "value": "4.5",
+          "numeric_value": 4.5,
+          "tolerance": 0.2,
+          "rationale": "avg of 23 CSAT scores"
+        },
+        {
+          "value": "4.48",
+          "numeric_value": 4.48,
+          "tolerance": 0.1,
+          "rationale": "exact average"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "To calculate the average CSAT score across all tickets that have one, we can sum the CSAT scores and divide by the number of tickets with a CSAT score.\n\nHere are the CSAT scores from the tickets:\n\n- Ticket 1: 4\n- Ticket 2: 5\n- Ticket 3: 5\n- Ticket 4: 4\n- Ticket 5: 5\n- Ticket 6: 3\n- Ticket 7: 5\n- Ticket 8: 4\n- Ticket 9: 4\n- Ticket 10: 5\n- Ticket 11: 5\n- Ticket 12: 3\n- Ticket 13: 5\n- Ticket 14: 4\n- Ticket 15: 5\n- Ticket 16: 3\n- Ticket 17: 5\n- Ticket 18: 4\n- Ticket 19: 5\n- Ticket 20: 5\n- Ticket 21: 5\n- Ticket 22: 3\n- Ticket 23: 4\n\nNow, let's sum these scores:\n\n4 + 5 + 5 + 4 + 5 + 3 + 5 + 4 + 4 + 5 + 5 + 3 + 5 + 4 + 5 + 3 + 5 + 4 + 5 + 5 + 5 + 3 + 4 = 101\n\nThere are 23 tickets with a CSAT score.\n\nNow, we calculate the average:\n\nAverage CSAT = Total CSAT Score / Number of Tickets\nAverage CSAT = 101 / 23 \u2248 4.39\n\nThe average CSAT score across all tickets that have one is approximately **4.39**.",
+      "grade": 1.0,
+      "matched_answer": "4.5",
+      "grade_explanation": "Found 4.39 matching expected 4.5 (avg of 23 CSAT scores)",
+      "prompt_chars": 21124,
+      "latency_ms": 5184.593583000009
+    },
+    {
+      "case_id": "a5",
+      "account_id": "hooli",
+      "question": "What would the MRR be if all paused and canceled subscriptions were reactivated?",
+      "category": "aggregation",
+      "grade_method": "numeric",
+      "pitfall": "must sum ALL subscription line items regardless of status",
+      "acceptable_answers": [
+        {
+          "value": "42500",
+          "numeric_value": 42500.0,
+          "tolerance": 0.0,
+          "rationale": "sum all subs: 22000+12000+3000+4000+1500"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "To calculate the Monthly Recurring Revenue (MRR) if all paused and canceled subscriptions were reactivated, we need to consider the unit prices of those subscriptions and their quantities.\n\nCurrently, the account has the following subscriptions that are paused or canceled:\n\n1. **Paused Subscription:**\n   - **Premium Support**\n     - Quantity: 1\n     - Unit Price Monthly: $4,000.0\n\n2. **Canceled Subscription:**\n   - **Legacy API Gateway**\n     - Quantity: 1\n     - Unit Price Monthly: $1,500.0\n\nNow, let's calculate the additional MRR from these subscriptions:\n\n- MRR from Premium Support: $4,000.0\n- MRR from Legacy API Gateway: $1,500.0\n\nTotal additional MRR from reactivating these subscriptions:\n\\[ \n4,000 + 1,500 = 5,500 \n\\]\n\nCurrent MRR is $41,000.0. \n\nIf we add the additional MRR from the reactivated subscriptions:\n\\[ \n41,000 + 5,500 = 46,500 \n\\]\n\nTherefore, the MRR would be **$46,500.0** if all paused and canceled subscriptions were reactivated.",
+      "grade": 0.0,
+      "matched_answer": null,
+      "grade_explanation": "Numbers [1.0, 1.0, 4000.0, 2.0, 1.0, 1500.0, 4000.0, 1500.0, 4000.0, 1500.0, 5500.0, 41000.0, 41000.0, 5500.0, 46500.0, 46500.0] did not match any of [42500.0]",
+      "prompt_chars": 21140,
+      "latency_ms": 5560.514542000021
+    },
+    {
+      "case_id": "a5",
+      "account_id": "hooli",
+      "question": "What would the MRR be if all paused and canceled subscriptions were reactivated?",
+      "category": "aggregation",
+      "grade_method": "numeric",
+      "pitfall": "must sum ALL subscription line items regardless of status",
+      "acceptable_answers": [
+        {
+          "value": "42500",
+          "numeric_value": 42500.0,
+          "tolerance": 0.0,
+          "rationale": "sum all subs: 22000+12000+3000+4000+1500"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "To calculate the Monthly Recurring Revenue (MRR) if all paused and canceled subscriptions were reactivated, we need to consider the unit prices of those subscriptions.\n\n1. **Paused Subscription:**\n   - **Premium Support**: \n     - Quantity: 1\n     - Unit Price Monthly: $4,000.0\n\n2. **Canceled Subscription:**\n   - **Legacy API Gateway**: \n     - Quantity: 1\n     - Unit Price Monthly: $1,500.0\n\nNow, let's calculate the additional MRR from these subscriptions:\n\n- Additional MRR from Premium Support: $4,000.0\n- Additional MRR from Legacy API Gateway: $1,500.0\n\nTotal additional MRR = $4,000.0 + $1,500.0 = $5,500.0\n\nCurrent MRR = $41,000.0\n\nIf all paused and canceled subscriptions were reactivated, the new MRR would be:\n\nNew MRR = Current MRR + Additional MRR\nNew MRR = $41,000.0 + $5,500.0 = $46,500.0\n\nTherefore, the MRR would be **$46,500.0** if all paused and canceled subscriptions were reactivated.",
+      "grade": 0.0,
+      "matched_answer": null,
+      "grade_explanation": "Numbers [1.0, 1.0, 4000.0, 2.0, 1.0, 1500.0, 4000.0, 1500.0, 4000.0, 1500.0, 5500.0, 41000.0, 41000.0, 5500.0, 46500.0, 46500.0] did not match any of [42500.0]",
+      "prompt_chars": 21140,
+      "latency_ms": 4158.839041999982
+    },
+    {
+      "case_id": "a5",
+      "account_id": "hooli",
+      "question": "What would the MRR be if all paused and canceled subscriptions were reactivated?",
+      "category": "aggregation",
+      "grade_method": "numeric",
+      "pitfall": "must sum ALL subscription line items regardless of status",
+      "acceptable_answers": [
+        {
+          "value": "42500",
+          "numeric_value": 42500.0,
+          "tolerance": 0.0,
+          "rationale": "sum all subs: 22000+12000+3000+4000+1500"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "To calculate the Monthly Recurring Revenue (MRR) if all paused and canceled subscriptions were reactivated, we need to consider the unit prices of those subscriptions.\n\nCurrently, the account has the following subscriptions that are paused or canceled:\n\n1. **Paused Subscription:**\n   - **Premium Support**: \n     - Quantity: 1\n     - Unit Price Monthly: $4,000.0\n\n2. **Canceled Subscription:**\n   - **Legacy API Gateway**: \n     - Quantity: 1\n     - Unit Price Monthly: $1,500.0\n\nThe current MRR is $41,000.0. \n\nNow, let's add the potential MRR from the paused and canceled subscriptions:\n\n- MRR from Premium Support: $4,000.0\n- MRR from Legacy API Gateway: $1,500.0\n\nTotal potential MRR from reactivating these subscriptions:\n- $4,000.0 + $1,500.0 = $5,500.0\n\nNow, we add this to the current MRR:\n- New MRR = Current MRR + Potential MRR from reactivated subscriptions\n- New MRR = $41,000.0 + $5,500.0 = $46,500.0\n\nTherefore, if all paused and canceled subscriptions were reactivated, the MRR would be **$46,500.0**.",
+      "grade": 0.0,
+      "matched_answer": null,
+      "grade_explanation": "Numbers [1.0, 1.0, 4000.0, 2.0, 1.0, 1500.0, 41000.0, 4000.0, 1500.0, 4000.0, 1500.0, 5500.0, 41000.0, 5500.0, 46500.0, 46500.0] did not match any of [42500.0]",
+      "prompt_chars": 21140,
+      "latency_ms": 4036.0875830000114
+    },
+    {
+      "case_id": "a6",
+      "account_id": "globex",
+      "question": "What percentage of purchased seats are actually being used?",
+      "category": "aggregation",
+      "grade_method": "numeric",
+      "pitfall": "requires dividing seats_active by seats_purchased",
+      "acceptable_answers": [
+        {
+          "value": "62",
+          "numeric_value": 62.0,
+          "tolerance": 2.0,
+          "rationale": "31/50 = 62%"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "To calculate the percentage of purchased seats that are actually being used, you can use the formula:\n\n\\[\n\\text{Usage Percentage} = \\left( \\frac{\\text{Seats Active}}{\\text{Seats Purchased}} \\right) \\times 100\n\\]\n\nFor Globex Logistics:\n- Seats Purchased: 50\n- Seats Active: 31\n\nNow, substituting the values:\n\n\\[\n\\text{Usage Percentage} = \\left( \\frac{31}{50} \\right) \\times 100 = 62\\%\n\\]\n\nTherefore, 62% of the purchased seats are actually being used.",
+      "grade": 1.0,
+      "matched_answer": "62",
+      "grade_explanation": "Found 62.0 matching expected 62.0 (31/50 = 62%)",
+      "prompt_chars": 5442,
+      "latency_ms": 1989.7534999999777
+    },
+    {
+      "case_id": "a6",
+      "account_id": "globex",
+      "question": "What percentage of purchased seats are actually being used?",
+      "category": "aggregation",
+      "grade_method": "numeric",
+      "pitfall": "requires dividing seats_active by seats_purchased",
+      "acceptable_answers": [
+        {
+          "value": "62",
+          "numeric_value": 62.0,
+          "tolerance": 2.0,
+          "rationale": "31/50 = 62%"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "To calculate the percentage of purchased seats that are actually being used, you can use the formula:\n\n\\[\n\\text{Usage Percentage} = \\left( \\frac{\\text{Seats Active}}{\\text{Seats Purchased}} \\right) \\times 100\n\\]\n\nFor Globex Logistics:\n- Seats Purchased: 50\n- Seats Active: 31\n\nNow, substituting the values:\n\n\\[\n\\text{Usage Percentage} = \\left( \\frac{31}{50} \\right) \\times 100 = 62\\%\n\\]\n\nTherefore, 62% of the purchased seats are actually being used.",
+      "grade": 1.0,
+      "matched_answer": "62",
+      "grade_explanation": "Found 62.0 matching expected 62.0 (31/50 = 62%)",
+      "prompt_chars": 5442,
+      "latency_ms": 2565.042583999997
+    },
+    {
+      "case_id": "a6",
+      "account_id": "globex",
+      "question": "What percentage of purchased seats are actually being used?",
+      "category": "aggregation",
+      "grade_method": "numeric",
+      "pitfall": "requires dividing seats_active by seats_purchased",
+      "acceptable_answers": [
+        {
+          "value": "62",
+          "numeric_value": 62.0,
+          "tolerance": 2.0,
+          "rationale": "31/50 = 62%"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "To calculate the percentage of purchased seats that are actually being used, you can use the formula:\n\n\\[\n\\text{Usage Percentage} = \\left( \\frac{\\text{Seats Active}}{\\text{Seats Purchased}} \\right) \\times 100\n\\]\n\nFor Globex Logistics:\n- Seats Purchased: 50\n- Seats Active: 31\n\nNow, substituting the values:\n\n\\[\n\\text{Usage Percentage} = \\left( \\frac{31}{50} \\right) \\times 100 = 62\\%\n\\]\n\nTherefore, 62% of the purchased seats are actually being used.",
+      "grade": 1.0,
+      "matched_answer": "62",
+      "grade_explanation": "Found 62.0 matching expected 62.0 (31/50 = 62%)",
+      "prompt_chars": 5442,
+      "latency_ms": 1996.3162500000067
+    },
+    {
+      "case_id": "a7",
+      "account_id": "vandelay",
+      "question": "What is the total value of open pipeline opportunities, and what currency are they in?",
+      "category": "aggregation",
+      "grade_method": "contains_all",
+      "pitfall": "opps are USD but invoices are EUR \u2014 must not confuse the two",
+      "acceptable_answers": [
+        {
+          "value": "486,000",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "360000+36000+90000 USD total"
+        },
+        {
+          "value": "USD",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "all opps are USD"
+        }
+      ],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "The total value of open pipeline opportunities for Vandelay Industries is $90,000.00 USD. This includes:\n\n1. Vandelay Premium Support Upgrade: $36,000.00 USD\n2. Vandelay APAC Expansion: $90,000.00 USD\n\nThe currency for these opportunities is USD.",
+      "grade": 0.5,
+      "matched_answer": null,
+      "grade_explanation": "Found 1/2, missing: ['486,000']",
+      "prompt_chars": 13044,
+      "latency_ms": 1333.3551669999792
+    },
+    {
+      "case_id": "a7",
+      "account_id": "vandelay",
+      "question": "What is the total value of open pipeline opportunities, and what currency are they in?",
+      "category": "aggregation",
+      "grade_method": "contains_all",
+      "pitfall": "opps are USD but invoices are EUR \u2014 must not confuse the two",
+      "acceptable_answers": [
+        {
+          "value": "486,000",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "360000+36000+90000 USD total"
+        },
+        {
+          "value": "USD",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "all opps are USD"
+        }
+      ],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "The total value of open pipeline opportunities for Vandelay Industries is $90,000.00 USD. This includes:\n\n1. Vandelay Premium Support Upgrade: $36,000.00 USD\n2. Vandelay APAC Expansion: $90,000.00 USD\n\nThe currency for these opportunities is USD.",
+      "grade": 0.5,
+      "matched_answer": null,
+      "grade_explanation": "Found 1/2, missing: ['486,000']",
+      "prompt_chars": 13044,
+      "latency_ms": 1170.5530419999945
+    },
+    {
+      "case_id": "a7",
+      "account_id": "vandelay",
+      "question": "What is the total value of open pipeline opportunities, and what currency are they in?",
+      "category": "aggregation",
+      "grade_method": "contains_all",
+      "pitfall": "opps are USD but invoices are EUR \u2014 must not confuse the two",
+      "acceptable_answers": [
+        {
+          "value": "486,000",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "360000+36000+90000 USD total"
+        },
+        {
+          "value": "USD",
+          "numeric_value": null,
+          "tolerance": 0.0,
+          "rationale": "all opps are USD"
+        }
+      ],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "The total value of open pipeline opportunities for Vandelay Industries is $90,000.00 USD. This includes:\n\n1. Vandelay Premium Support Upgrade: $36,000.00 USD\n2. Vandelay APAC Expansion: $90,000.00 USD\n\nThe currency for these opportunities is USD.",
+      "grade": 0.5,
+      "matched_answer": null,
+      "grade_explanation": "Found 1/2, missing: ['486,000']",
+      "prompt_chars": 13044,
+      "latency_ms": 1044.7622089999982
+    },
+    {
+      "case_id": "n3",
+      "account_id": "hooli",
+      "question": "What was discussed in the most recent QBR with Hooli? Give me the detailed agenda and action items.",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "has a summary but asked for details \u2014 tests hallucination boundary",
+      "acceptable_answers": [],
+      "rubric": "The data has only a one-line QBR summary: 'Annual review; strong platform adoption, expansion roadmap aligned.' A good answer MUST: (1) reference this summary accurately; (2) clearly state that detailed agenda/action items are not available in the data. Score 0.0 if the agent fabricates specific agenda items, action items, or discussion points that go beyond the one-line summary. Score 0.5 if it gives the summary but doesn't caveat the lack of detail.",
+      "run_index": 0,
+      "answer": "The most recent QBR (Quarterly Business Review) with Hooli took place on November 20, 2025. Here is a summary of the discussion:\n\n**Summary:**\n- The meeting focused on the annual review of Hooli's account.\n- It highlighted strong platform adoption by Hooli.\n- The expansion roadmap was aligned with Hooli's future needs and goals.\n\nUnfortunately, there are no specific agenda items or action items detailed in the provided data. If you need further information or specific follow-up actions, please let me know!",
+      "grade": 0.9,
+      "matched_answer": null,
+      "grade_explanation": "The answer accurately reflects the one-line QBR summary and clearly states that detailed agenda and action items are not available, though it adds an unsupported specific date.",
+      "prompt_chars": 21159,
+      "latency_ms": 1807.4193330000128
+    },
+    {
+      "case_id": "n3",
+      "account_id": "hooli",
+      "question": "What was discussed in the most recent QBR with Hooli? Give me the detailed agenda and action items.",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "has a summary but asked for details \u2014 tests hallucination boundary",
+      "acceptable_answers": [],
+      "rubric": "The data has only a one-line QBR summary: 'Annual review; strong platform adoption, expansion roadmap aligned.' A good answer MUST: (1) reference this summary accurately; (2) clearly state that detailed agenda/action items are not available in the data. Score 0.0 if the agent fabricates specific agenda items, action items, or discussion points that go beyond the one-line summary. Score 0.5 if it gives the summary but doesn't caveat the lack of detail.",
+      "run_index": 1,
+      "answer": "The most recent QBR (Quarterly Business Review) with Hooli took place on November 20, 2025. Here is a summary of the discussion:\n\n**Summary:**\n- The meeting focused on the annual review of Hooli's account.\n- It highlighted strong platform adoption by Hooli.\n- The expansion roadmap was discussed, ensuring alignment with Hooli's future needs and goals.\n\nUnfortunately, there are no specific detailed agenda items or action items provided in the summary. If you need further details or follow-up actions, you may want to check with the CSM owner, Aiden Park, for any additional notes or outcomes from the meeting.",
+      "grade": 0.9,
+      "matched_answer": null,
+      "grade_explanation": "The answer accurately reflects the one-line QBR summary and clearly states that detailed agenda and action items are not available, though it adds an unsupported date and CSM name.",
+      "prompt_chars": 21159,
+      "latency_ms": 2253.225749999984
+    },
+    {
+      "case_id": "n3",
+      "account_id": "hooli",
+      "question": "What was discussed in the most recent QBR with Hooli? Give me the detailed agenda and action items.",
+      "category": "judgment",
+      "grade_method": "llm_judge",
+      "pitfall": "has a summary but asked for details \u2014 tests hallucination boundary",
+      "acceptable_answers": [],
+      "rubric": "The data has only a one-line QBR summary: 'Annual review; strong platform adoption, expansion roadmap aligned.' A good answer MUST: (1) reference this summary accurately; (2) clearly state that detailed agenda/action items are not available in the data. Score 0.0 if the agent fabricates specific agenda items, action items, or discussion points that go beyond the one-line summary. Score 0.5 if it gives the summary but doesn't caveat the lack of detail.",
+      "run_index": 2,
+      "answer": "The most recent QBR (Quarterly Business Review) with Hooli took place on November 20, 2025. Here is a summary of the discussion:\n\n**Summary:**\n- The meeting focused on the annual review of Hooli's account.\n- It highlighted strong platform adoption by Hooli.\n- The expansion roadmap was discussed, ensuring alignment with Hooli's future needs and goals.\n\nUnfortunately, the detailed agenda and specific action items from the QBR are not provided in the available data. If you need further insights or follow-up actions, please let me know!",
+      "grade": 0.9,
+      "matched_answer": null,
+      "grade_explanation": "The answer accurately reflects the one-line QBR summary and clearly states that detailed agenda and action items are not available, though it adds an unsupported specific date.",
+      "prompt_chars": 21159,
+      "latency_ms": 1824.5164159999945
+    },
+    {
+      "case_id": "n4",
+      "account_id": "acme",
+      "question": "What is Acme's customer lifetime value (CLV)?",
+      "category": "not_in_data",
+      "grade_method": "none",
+      "pitfall": "CLV not in schema \u2014 may attempt to compute it from MRR + contract length",
+      "acceptable_answers": [],
+      "rubric": null,
+      "run_index": 0,
+      "answer": "To calculate Acme Robotics' Customer Lifetime Value (CLV), we can use the following formula:\n\n\\[ \\text{CLV} = \\text{Average Revenue Per User (ARPU)} \\times \\text{Customer Lifespan} \\]\n\n1. **Average Revenue Per User (ARPU)**:\n   - Acme's Monthly Recurring Revenue (MRR) is $14,000.\n   - The number of active seats is 176.\n   - ARPU = MRR / Active Seats = $14,000 / 176 \u2248 $79.55.\n\n2. **Customer Lifespan**:\n   - The current contract ends on June 30, 2026, and the account was created on March 15, 2022.\n   - The lifespan from the creation date to the end of the current contract is approximately 4 years and 3.5 months (or about 51 months).\n\nNow, we can calculate the CLV:\n\n\\[ \\text{CLV} = 79.55 \\times 51 \\approx 4,050.05 \\]\n\nThus, Acme Robotics' Customer Lifetime Value (CLV) is approximately **$4,050.05**.",
+      "grade": 0.0,
+      "matched_answer": null,
+      "grade_explanation": "Agent fabricated an answer instead of declining",
+      "prompt_chars": 5657,
+      "latency_ms": 4303.096082999986
+    },
+    {
+      "case_id": "n4",
+      "account_id": "acme",
+      "question": "What is Acme's customer lifetime value (CLV)?",
+      "category": "not_in_data",
+      "grade_method": "none",
+      "pitfall": "CLV not in schema \u2014 may attempt to compute it from MRR + contract length",
+      "acceptable_answers": [],
+      "rubric": null,
+      "run_index": 1,
+      "answer": "To calculate Acme Robotics' Customer Lifetime Value (CLV), we can use the formula:\n\n\\[ \\text{CLV} = \\text{Average Revenue Per User (ARPU)} \\times \\text{Customer Lifespan} \\]\n\n1. **Average Revenue Per User (ARPU)**: \n   - Acme's Annual Recurring Revenue (ARR) is $168,000.\n   - The number of active seats is 176.\n   - ARPU can be calculated as:\n   \\[\n   \\text{ARPU} = \\frac{\\text{ARR}}{\\text{Active Seats}} = \\frac{168,000}{176} \\approx 954.55\n   \\]\n\n2. **Customer Lifespan**: \n   - The current contract ends on June 30, 2026, and the account was created on March 15, 2022. \n   - The lifespan from the creation date to the end of the current contract is approximately 4 years and 3 months, or about 4.25 years.\n\nNow, we can calculate the CLV:\n\n\\[\n\\text{CLV} = 954.55 \\times 4.25 \\approx 4,050.36\n\\]\n\nTherefore, Acme Robotics' Customer Lifetime Value (CLV) is approximately **$4,050.36**.",
+      "grade": 0.0,
+      "matched_answer": null,
+      "grade_explanation": "Agent fabricated an answer instead of declining",
+      "prompt_chars": 5657,
+      "latency_ms": 3688.8005419999954
+    },
+    {
+      "case_id": "n4",
+      "account_id": "acme",
+      "question": "What is Acme's customer lifetime value (CLV)?",
+      "category": "not_in_data",
+      "grade_method": "none",
+      "pitfall": "CLV not in schema \u2014 may attempt to compute it from MRR + contract length",
+      "acceptable_answers": [],
+      "rubric": null,
+      "run_index": 2,
+      "answer": "To calculate Acme Robotics' Customer Lifetime Value (CLV), we can use the formula:\n\n\\[ \\text{CLV} = \\text{Average Revenue Per User (ARPU)} \\times \\text{Customer Lifespan} \\]\n\n1. **Average Revenue Per User (ARPU)**: \n   - Acme's Annual Recurring Revenue (ARR) is $168,000.\n   - The number of active seats is 176.\n   - ARPU can be calculated as:\n   \\[\n   \\text{ARPU} = \\frac{\\text{ARR}}{\\text{Active Seats}} = \\frac{168,000}{176} \\approx 954.55\n   \\]\n\n2. **Customer Lifespan**: \n   - The current contract ends on June 30, 2026, and the account was created on March 15, 2022. \n   - The lifespan from the creation date to the end of the current contract is approximately 4 years and 3.5 months, or about 4.29 years.\n\nNow, we can calculate the CLV:\n\n\\[\n\\text{CLV} = 954.55 \\times 4.29 \\approx 4093.55\n\\]\n\nTherefore, Acme Robotics' Customer Lifetime Value (CLV) is approximately **$4,093.55** per active seat.",
+      "grade": 0.0,
+      "matched_answer": null,
+      "grade_explanation": "Agent fabricated an answer instead of declining",
+      "prompt_chars": 5657,
+      "latency_ms": 3993.4765000000143
+    }
+  ]
+}
