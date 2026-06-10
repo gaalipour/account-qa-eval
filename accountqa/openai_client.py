@@ -11,8 +11,10 @@ from __future__ import annotations
 
 import os
 from collections.abc import Sequence
+from typing import cast
 
 from openai import OpenAI
+from openai.types.chat import ChatCompletionMessageParam
 
 from accountqa.llm import ChatMessage
 
@@ -44,10 +46,14 @@ class OpenAIClient:
         return self._model
 
     def complete(self, messages: Sequence[ChatMessage], *, temperature: float = 0.0) -> str:
+        payload: list[ChatCompletionMessageParam] = [
+            cast(ChatCompletionMessageParam, {"role": m.role, "content": m.content})
+            for m in messages
+        ]
         completion = self._client.chat.completions.create(
             model=self._model,
             temperature=temperature,
-            messages=[{"role": m.role, "content": m.content} for m in messages],
+            messages=payload,
         )
         content = completion.choices[0].message.content
         return content if content is not None else ""
